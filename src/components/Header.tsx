@@ -36,7 +36,7 @@ export const Header: React.FC = () => {
   return (
     <header className="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
       {/* Top Utility Bar (Translucent Glassy #0C1730/70) */}
-      <div className="bg-[#0C1730]/90 backdrop-blur-md text-slate-200 text-xs border-b border-white/10 px-4 hidden md:block">
+      <div className={`transition-colors duration-300 text-slate-200 text-xs border-b border-white/10 px-4 hidden md:block ${isScrolled ? 'bg-[#0C1730]/90 backdrop-blur-md' : ''}`}>
         <div className="max-w-7xl mx-auto flex justify-between items-center">
           <div className="flex items-center gap-6">
             <span className="flex items-center gap-1.5 text-slate-200">
@@ -70,7 +70,9 @@ export const Header: React.FC = () => {
         className={`transition-all duration-300 ${
           isScrolled 
             ? 'bg-[#0C1730]/90 backdrop-blur-md py-3 shadow-md border-b border-white/10' 
-            : 'bg-[#0C1730]/90 backdrop-blur-md py-3.5 border-b border-white/10'
+            : isMobileMenuOpen
+            ? 'bg-[#0C1730] py-3.5'
+            : 'py-3.5'
         }`}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center">
@@ -92,7 +94,7 @@ export const Header: React.FC = () => {
           </a>
 
           {/* Desktop Navigation Links */}
-          <div className="hidden lg:flex items-center gap-6 xl:gap-7 text-xs xl:text-sm font-medium whitespace-nowrap">
+          <div className="hidden xl:flex items-center gap-7 text-sm font-medium whitespace-nowrap">
             {navLinks.map((link) => (
               <a
                 key={link.href}
@@ -107,7 +109,7 @@ export const Header: React.FC = () => {
           </div>
 
           {/* Action CTAs */}
-          <div className="hidden sm:flex items-center gap-3">
+          <div className="hidden sm:flex items-center gap-3 mr-auto xl:mr-0 ml-3 xl:ml-0">
             <a
               href={COMPANY_INFO.whatsappUrl}
               target="_blank"
@@ -121,7 +123,7 @@ export const Header: React.FC = () => {
           </div>
 
           {/* Mobile Menu Toggle */}
-          <div className="flex items-center gap-2 lg:hidden">
+          <div className="flex items-center gap-2 xl:hidden">
             <a
               href={`tel:${COMPANY_INFO.phone}`}
               className="w-11 h-11 inline-flex items-center justify-center rounded-lg bg-white/10 text-[#F2B134] hover:bg-white/20"
@@ -145,7 +147,7 @@ export const Header: React.FC = () => {
 
         {/* Mobile Dropdown Menu */}
         {isMobileMenuOpen && (
-          <div className="lg:hidden bg-[#0C1730] border-t border-white/10 px-4 pt-3 pb-6 space-y-3 shadow-xl animate-in slide-in-from-top-2 duration-200">
+          <div className="xl:hidden bg-[#0C1730] border-t border-white/10 px-4 pt-3 pb-6 space-y-3 shadow-xl animate-in slide-in-from-top-2 duration-200">
             <div className="py-2 px-3 rounded-xl bg-white/5 border border-white/10 text-xs text-slate-200 flex items-center justify-between">
               <span>مدیریت: <strong className="text-white">{COMPANY_INFO.manager}</strong></span>
               <span className="font-mono text-slate-200">{COMPANY_INFO.phoneDisplay}</span>
