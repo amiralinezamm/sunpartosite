@@ -70,8 +70,12 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
           {/* Image */}
           <div className="relative rounded-xl overflow-hidden aspect-[16/9] border border-slate-200 bg-slate-100">
             <img
-              src={project.image}
+              src={project.image.src}
+              srcSet={project.image.srcSet}
+              sizes="(max-width: 767px) and (min-resolution: 2.5dppx) 62vw, (min-width: 768px) 720px, 100vw"
               alt={`تصویر شماتیک پروژه ${project.title}`}
+              width={project.image.width}
+              height={project.image.height}
               className="w-full h-full object-cover"
             />
             <div className="absolute bottom-3 right-3 px-3 py-1.5 rounded-lg bg-white/95 backdrop-blur-md text-xs font-semibold text-slate-800 border border-slate-200 flex items-center gap-1.5 shadow-xs">

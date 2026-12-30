@@ -6,9 +6,20 @@
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",
-    "not_found_handling": "single-page-application",
-    "run_worker_first": ["/api/*", "/admin", "/admin/*"]
+    "not_found_handling": "404-page",
+    // Everything goes through worker/index.ts: http/www redirects, and no long cache on missing files
+    "run_worker_first": true
   },
+  // Both hosts reach this Worker; worker/index.ts sends www to the bare domain with a 301
+  "routes": [
+    { "pattern": "sunparto.ir", "custom_domain": true },
+    { "pattern": "www.sunparto.ir", "custom_domain": true }
+  ],
+  // Keep the workers.dev address and per-version preview links; adding routes would turn them off
+  "workers_dev": true,
+  "preview_urls": true,
+  // Without this, "wrangler dev" pretends to be sunparto.ir over http and every request redirects
+  "dev": { "host": "localhost" },
   "d1_databases": [
     {
       "binding": "DB",

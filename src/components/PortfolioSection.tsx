@@ -77,10 +77,12 @@ export const PortfolioSection: React.FC = () => {
                 {/* Project Image Box with High-Impact ALT Tag for SEO */}
                 <div className="relative aspect-[16/10] overflow-hidden bg-slate-100">
                   <img
-                    src={project.image}
+                    src={project.image.src}
+                    srcSet={project.image.srcSet}
+                    sizes="(max-width: 767px) and (min-resolution: 2.5dppx) 62vw, (min-width: 1280px) 400px, (min-width: 1024px) 33vw, (min-width: 768px) 50vw, calc(100vw - 2rem)"
                     alt={`تصویر شماتیک پروژه ${project.title} در ${project.location}`}
-                    width="600"
-                    height="375"
+                    width={project.image.width}
+                    height={project.image.height}
                     loading="lazy"
                     className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
                   />

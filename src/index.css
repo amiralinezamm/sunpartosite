@@ -6,52 +6,28 @@
   --font-mono: 'Diodrum Arabic', Tahoma, ui-monospace, monospace;
 }
 
+/* Two weights only, subset to Persian + Latin (about 19 KB each), preloaded and activated early in
+   index.html so they are ready before the first paint. font-medium renders as Regular,
+   font-semibold and up as Bold. */
 @font-face {
   font-family: 'Diodrum Arabic';
-  src: url('/fonts/DiodrumArabic-Extralight.woff2') format('woff2');
-  font-weight: 200;
+  src: url('./assets/fonts/DiodrumArabic-Regular.woff2') format('woff2');
+  font-weight: 200 500;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
   font-family: 'Diodrum Arabic';
-  src: url('/fonts/DiodrumArabic-Light.woff2') format('woff2');
-  font-weight: 300;
+  src: url('./assets/fonts/DiodrumArabic-Bold.woff2') format('woff2');
+  font-weight: 600 900;
   font-style: normal;
   font-display: swap;
 }
 
-@font-face {
-  font-family: 'Diodrum Arabic';
-  src: url('/fonts/DiodrumArabic-Regular.woff2') format('woff2');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Diodrum Arabic';
-  src: url('/fonts/DiodrumArabic-Medium.woff2') format('woff2');
-  font-weight: 500;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Diodrum Arabic';
-  src: url('/fonts/DiodrumArabic-Semibold.woff2') format('woff2');
-  font-weight: 600;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Diodrum Arabic';
-  src: url('/fonts/DiodrumArabic-Bold.woff2') format('woff2');
-  font-weight: 700 900;
-  font-style: normal;
-  font-display: swap;
+/* Set and cleared by the inline script in index.html */
+.fonts-wait #root {
+  visibility: hidden;
 }
 
 @layer base {

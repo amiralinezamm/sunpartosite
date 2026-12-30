@@ -36,12 +36,12 @@
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/site.webmanifest" />
 
-    <!-- Hero image preload for faster LCP -->
-    <link rel="preload" as="image" href="/video/hero-mascot-poster.webp" type="image/webp" fetchpriority="high" />
+    <!-- Self-hosted Diodrum Arabic, ahead of the hero image so text does not re-wrap after first paint -->
+    <link rel="preload" as="font" type="font/woff2" href="/src/assets/fonts/DiodrumArabic-Regular.woff2" crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href="/src/assets/fonts/DiodrumArabic-Bold.woff2" crossorigin />
 
-    <!-- Self-hosted Diodrum Arabic: preload the two most-used weights -->
-    <link rel="preload" as="font" type="font/woff2" href="/fonts/DiodrumArabic-Regular.woff2" crossorigin />
-    <link rel="preload" as="font" type="font/woff2" href="/fonts/DiodrumArabic-Bold.woff2" crossorigin />
+    <!-- Hero image preload for faster LCP -->
+    <link rel="preload" as="image" href="/src/assets/video/hero-mascot-poster.webp" type="image/webp" fetchpriority="high" />
 
     <!-- Schema.org JSON-LD (FAQPage is emitted by the FAQ section from the same data shown on the page) -->
     <script type="application/ld+json">
@@ -118,6 +118,17 @@
     </script>
   </head>
   <body class="bg-white text-slate-900 font-['Diodrum_Arabic',Tahoma,sans-serif] antialiased selection:bg-amber-400 selection:text-slate-950 overflow-x-hidden">
+    <!-- Hold the first paint until the two preloaded fonts are active (700 ms at most). Painting with a
+         system font first re-wraps the text and makes the page jump. Without JS nothing is held. -->
+    <script>
+      (function (d) {
+        if (!d.fonts) return;
+        var c = d.documentElement.classList, show = function () { c.remove('fonts-wait'); };
+        c.add('fonts-wait');
+        setTimeout(show, 700);
+        Promise.all(['400', '700'].map(function (w) { return d.fonts.load(w + ' 1em "Diodrum Arabic"', 'س'); })).then(show, show);
+      })(document);
+    </script>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>

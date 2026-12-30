@@ -1,6 +1,17 @@
 import React from 'react';
+import calculatorImg from '../assets/mascot/calculator.webp?w=400&format=webp';
+import faqImg from '../assets/mascot/faq.webp?w=400&format=webp';
+import installerImg from '../assets/mascot/installer.webp?w=400&format=webp';
+import supportImg from '../assets/mascot/support.webp?format=webp';
 
 export type MascotPose = 'support' | 'calculator' | 'faq' | 'installer';
+
+const MASCOT_SRC: Record<MascotPose, string> = {
+  support: supportImg,
+  calculator: calculatorImg,
+  faq: faqImg,
+  installer: installerImg,
+};
 
 const MASCOT_ALT: Record<MascotPose, string> = {
   support: 'مسکات سان پرتو با هدست پشت میز پشتیبانی',
@@ -12,8 +23,8 @@ const MASCOT_ALT: Record<MascotPose, string> = {
 // Image width per pose; the desk scene is wider than the standing poses
 const MASCOT_SIZE: Record<MascotPose, { className: string; width: number; height: number }> = {
   support: { className: 'w-36 sm:w-56', width: 641, height: 700 },
-  calculator: { className: 'w-24 sm:w-32', width: 500, height: 900 },
-  faq: { className: 'w-24 sm:w-32', width: 500, height: 900 },
+  calculator: { className: 'w-24 sm:w-32', width: 496, height: 900 },
+  faq: { className: 'w-24 sm:w-32', width: 412, height: 900 },
   installer: { className: 'w-24 sm:w-32', width: 502, height: 900 },
 };
 
@@ -36,7 +47,7 @@ export const MascotCallout: React.FC<MascotCalloutProps> = ({ pose, title, text,
 
       <div className="relative flex items-end gap-4 sm:gap-8 pr-3 sm:pr-6 pl-5 sm:pl-8">
         <img
-          src={`/mascot/${pose}.webp`}
+          src={MASCOT_SRC[pose]}
           alt={MASCOT_ALT[pose]}
           width={MASCOT_SIZE[pose].width}
           height={MASCOT_SIZE[pose].height}

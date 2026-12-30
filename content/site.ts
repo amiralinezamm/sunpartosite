@@ -45,7 +45,6 @@ export const siteContent = {
       typeLight: '/brand/Logotype_light.svg',
       typeVertical: '/brand/Logotype_Regular_vertical.svg',
     },
-    mascot: '/mascot.webp',
     colors: {
       ink: '#0C1730',
       inkSoft: '#152449',

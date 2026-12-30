@@ -4,6 +4,16 @@ import { cleanup, handleCollect } from './collect';
 import { handleAdminApi } from './reports';
 import { Env, json } from './shared';
 
+const CANONICAL_HOST = 'sunparto.ir';
+
+// http:// and www. both answer with one permanent redirect to https://sunparto.ir
+function canonicalRedirect(url: URL): Response | null {
+  const isWww = url.hostname === `www.${CANONICAL_HOST}`;
+  const isPlainHttp = url.hostname === CANONICAL_HOST && url.protocol === 'http:';
+  if (!isWww && !isPlainHttp) return null;
+  return Response.redirect(`https://${CANONICAL_HOST}${url.pathname}${url.search}`, 301);
+}
+
 function dashboard() {
   const nonce = crypto.randomUUID().replace(/-/g, '');
   return new Response(dashboardHtml.replaceAll('__NONCE__', nonce), {
@@ -32,6 +42,9 @@ export default {
     const url = new URL(request.url);
     const { pathname } = url;
 
+    const redirect = canonicalRedirect(url);
+    if (redirect) return redirect;
+
     if (pathname === '/api/t') return handleCollect(request, env, url);
     if (pathname === '/admin' || pathname === '/admin/') return dashboard();
     if (pathname === '/api/admin/login') return handleLogin(request, env);
@@ -47,7 +60,15 @@ export default {
     }
 
     if (pathname.startsWith('/api/') || pathname.startsWith('/admin/')) return json({ error: 'not_found' }, 404);
-    return env.ASSETS.fetch(request);
+    const response = await env.ASSETS.fetch(request);
+    // public/_headers marks /assets/* as immutable, including the 404 for a missing file. A page opened
+    // in the middle of a deploy could then remember that 404 for a year, so errors are never cached.
+    if (response.status >= 400 && pathname.startsWith('/assets/')) {
+      const uncached = new Response(response.body, response);
+      uncached.headers.set('cache-control', 'no-store');
+      return uncached;
+    }
+    return response;
   },
 
   async scheduled(_event, env, _ctx) {

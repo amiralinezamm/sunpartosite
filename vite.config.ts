@@ -2,10 +2,13 @@ import tailwindcss from '@tailwindcss/vite';
 import react from '@vitejs/plugin-react';
 import path from 'path';
 import {defineConfig} from 'vite';
+import {imagetools} from 'vite-imagetools';
 
 export default defineConfig(() => {
   return {
-    plugins: [react(), tailwindcss()],
+    plugins: [react(), tailwindcss(), imagetools()],
+    // Never inline files as data URLs, so every asset gets a hashed, cacheable name under /assets
+    build: {assetsInlineLimit: 0},
     resolve: {
       alias: {
         '@': path.resolve(__dirname, '.'),

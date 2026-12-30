@@ -1,6 +1,8 @@
 import React from 'react';
 import { MessageCircle, ArrowDown, ShieldCheck, Sun, CheckCircle2, Award, Zap, Sparkles, Check } from 'lucide-react';
 import { COMPANY_INFO, TRUST_METRICS } from '../data/solarData';
+import heroVideo from '../assets/video/hero-mascot.mp4';
+import heroPoster from '../assets/video/hero-mascot-poster.webp';
 import siteContent from '../../content/site';
 import { scrollToSection } from '../utils/scroll';
 
@@ -137,8 +139,8 @@ export const Hero: React.FC = () => {
                 
                 {/* Official mascot on a solar rooftop (muted looping clip, poster shows before play) */}
                 <video
-                  src="/video/hero-mascot.mp4"
-                  poster="/video/hero-mascot-poster.webp"
+                  src={heroVideo}
+                  poster={heroPoster}
                   autoPlay
                   muted
                   loop

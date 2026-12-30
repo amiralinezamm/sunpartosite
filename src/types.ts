@@ -1,3 +1,10 @@
+export interface ResponsiveImage {
+  src: string;
+  srcSet: string;
+  width: number;
+  height: number;
+}
+
 export interface Project {
   id: string;
   title: string;
@@ -7,7 +14,7 @@ export interface Project {
   location: string;
   annualGeneration: string;
   description: string;
-  image: string;
+  image: ResponsiveImage;
   specs: {
     panelType: string;
     inverterType: string;
@@ -39,7 +46,7 @@ export interface ApplicationCategory {
   keyBenefits: string[];
   idealFor: string;
   savingsInsight: string;
-  image: string;
+  image: ResponsiveImage;
 }
 
 export interface Testimonial {

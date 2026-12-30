@@ -177,10 +177,12 @@ export const ApplicationsSection: React.FC = () => {
             <div className="lg:col-span-5">
               <div className="relative rounded-2xl overflow-hidden border border-slate-200/90 shadow-xs group aspect-[4/3] sm:aspect-[16/10] lg:aspect-square bg-slate-100">
                 <img
-                  src={activeCategory.image}
+                  src={activeCategory.image.src}
+                  srcSet={activeCategory.image.srcSet}
+                  sizes="(max-width: 767px) and (min-resolution: 2.5dppx) 62vw, (min-width: 1280px) 480px, (min-width: 1024px) 40vw, calc(100vw - 2rem)"
                   alt={`تصویر شماتیک سیستم برق خورشیدی ${activeCategory.title}`}
-                  width="800"
-                  height="600"
+                  width={activeCategory.image.width}
+                  height={activeCategory.image.height}
                   loading="lazy"
                   className="w-full h-full object-cover object-center group-hover:scale-103 transition-transform duration-500"
                 />
