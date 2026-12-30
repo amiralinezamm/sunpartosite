@@ -70,7 +70,7 @@ export const ContactSection: React.FC = () => {
         {/* Section Heading */}
         <div className="text-center max-w-3xl mx-auto mb-16 space-y-3">
           <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-50 text-amber-900 text-xs font-bold border border-amber-200 shadow-xs">
-            <UserCheck className="w-3.5 h-3.5 text-amber-600" />
+            <UserCheck className="w-3.5 h-3.5 text-amber-700" />
             <span>پاسخگویی سریع و حرفه‌ای</span>
           </div>
           <h2 id="contact-heading" className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-slate-950 tracking-tight">
@@ -98,23 +98,23 @@ export const ContactSection: React.FC = () => {
             <div className="bg-white border border-slate-200/90 rounded-2xl p-6 sm:p-7 space-y-5 shadow-xs">
               
               <div className="flex items-center gap-3.5 pb-4 border-b border-slate-100">
-                <div className="w-12 h-12 rounded-xl bg-amber-500 text-slate-950 flex items-center justify-center font-black shadow-xs">
+                <div className="w-12 h-12 shrink-0 rounded-xl bg-amber-500 text-slate-950 flex items-center justify-center font-black shadow-xs">
                   <UserCheck className="w-6 h-6 stroke-[2.2]" />
                 </div>
                 <div>
-                  <span className="text-[11px] text-amber-700 font-semibold block">مدیریت {siteContent.company.nameFa}</span>
+                  <span className="text-xs text-amber-700 font-semibold block">مدیریت {siteContent.company.nameFa}</span>
                   <h3 className="text-lg font-black text-slate-950">{siteContent.about.ceoName}</h3>
-                  <span className="text-xs text-slate-500">{siteContent.about.ceoBio}</span>
+                  <span className="text-xs text-slate-600">{siteContent.about.ceoBio}</span>
                 </div>
               </div>
 
               {/* Direct Phone */}
               <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/80 space-y-2">
-                <span className="text-xs text-slate-500 block">شماره تماس مستقیم و پشتیبانی:</span>
+                <span className="text-xs text-slate-600 block">شماره تماس مستقیم و پشتیبانی:</span>
                 <div className="flex items-center justify-between">
                   <a
                     href={`tel:${COMPANY_INFO.phone}`}
-                    className="text-xl sm:text-2xl font-black text-amber-700 font-mono tracking-wider hover:text-amber-800 transition-colors"
+                    className="inline-flex min-h-11 items-center text-xl sm:text-2xl font-black text-amber-700 font-mono tracking-wider hover:text-amber-800 transition-colors"
                     id="contact-section-phone"
                     title={`تماس با شرکت ${siteContent.company.nameFa}`}
                   >
@@ -122,7 +122,7 @@ export const ContactSection: React.FC = () => {
                   </a>
                   <a
                     href={`tel:${COMPANY_INFO.phone}`}
-                    className="p-2 rounded-lg bg-amber-500 text-slate-950 hover:bg-amber-400 transition-colors shadow-xs"
+                    className="w-11 h-11 inline-flex items-center justify-center rounded-lg bg-amber-500 text-slate-950 hover:bg-amber-400 transition-colors shadow-xs"
                     aria-label={`تماس تلفنی با ${siteContent.about.ceoName}`}
                   >
                     <Phone className="w-4 h-4" />
@@ -135,7 +135,7 @@ export const ContactSection: React.FC = () => {
                 href={COMPANY_INFO.whatsappUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-full flex items-center justify-center gap-2.5 py-3.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs sm:text-sm shadow-xs hover:shadow transition-all active:scale-98"
+                className="w-full flex items-center justify-center gap-2.5 py-3.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-sm shadow-xs hover:shadow transition-all active:scale-98"
                 id="contact-big-whatsapp-btn"
                 title="گفتگو در واتساپ"
               >
@@ -144,9 +144,9 @@ export const ContactSection: React.FC = () => {
               </a>
 
               {/* Office Address & Working Hours (NAP for Local SEO) */}
-              <address className="not-italic space-y-3 pt-2 text-xs sm:text-sm text-slate-700">
+              <address className="not-italic space-y-3 pt-2 text-sm text-slate-700">
                 <div className="flex items-start gap-2.5">
-                  <MapPin className="w-4 h-4 text-amber-600 shrink-0 mt-0.5" />
+                  <MapPin className="w-4 h-4 text-amber-700 shrink-0 mt-0.5" />
                   <div>
                     <span className="font-bold text-slate-900 block">آدرس دفتر مرکزی:</span>
                     <span className="text-slate-600">{siteContent.company.address}</span>
@@ -154,7 +154,7 @@ export const ContactSection: React.FC = () => {
                 </div>
 
                 <div className="flex items-start gap-2.5">
-                  <Clock className="w-4 h-4 text-amber-600 shrink-0 mt-0.5" />
+                  <Clock className="w-4 h-4 text-amber-700 shrink-0 mt-0.5" />
                   <div>
                     <span className="font-bold text-slate-900 block">ساعات کاری و پاسخگویی:</span>
                     <span className="text-slate-600">{COMPANY_INFO.workingHours}</span>
@@ -167,15 +167,15 @@ export const ContactSection: React.FC = () => {
             {/* Quick Guarantees Pill Box */}
             <div className="p-4 rounded-xl bg-white border border-slate-200/80 space-y-2 text-xs text-slate-700 shadow-xs">
               <div className="flex items-center gap-2">
-                <CheckCircle2 className="w-4 h-4 text-amber-600 shrink-0" />
+                <CheckCircle2 className="w-4 h-4 text-amber-700 shrink-0" />
                 <span>پاسخگویی سریع در واتساپ و تماس تلفنی</span>
               </div>
               <div className="flex items-center gap-2">
-                <CheckCircle2 className="w-4 h-4 text-amber-600 shrink-0" />
+                <CheckCircle2 className="w-4 h-4 text-amber-700 shrink-0" />
                 <span>پوشش مناطق {siteContent.serviceAreas.join('، ')}</span>
               </div>
               <div className="flex items-center gap-2">
-                <CheckCircle2 className="w-4 h-4 text-amber-600 shrink-0" />
+                <CheckCircle2 className="w-4 h-4 text-amber-700 shrink-0" />
                 <span>{siteContent.warranty.afterSalesService} و پیش‌فاکتور رسمی</span>
               </div>
             </div>
@@ -190,16 +190,16 @@ export const ContactSection: React.FC = () => {
               
               <div className="space-y-1">
                 <h3 className="text-lg font-bold text-slate-950 flex items-center gap-2">
-                  <Send className="w-4 h-4 text-amber-600" />
+                  <Send className="w-4 h-4 text-amber-700" />
                   فرم آنلاین درخواست بازدید و استعلام قیمت
                 </h3>
-                <p className="text-xs text-slate-500 font-normal">
+                <p className="text-sm text-slate-600 font-normal">
                   اطلاعات خود را وارد کنید؛ پیام آماده در واتساپ باز می‌شود و پس از ارسال آن، کارشناسان ما برای برآورد و پیش‌فاکتور با شما تماس می‌گیرند.
                 </p>
               </div>
 
               {isSubmitted ? (
-                <div className="p-5 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-900 text-xs sm:text-sm text-center space-y-2">
+                <div className="p-5 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-900 text-sm text-center space-y-2">
                   <CheckCircle2 className="w-8 h-8 text-emerald-600 mx-auto" />
                   <div className="font-bold text-slate-950">پیام شما در واتساپ آماده شد</div>
                   <p className="text-emerald-800">لطفاً در واتساپ دکمه ارسال را بزنید تا درخواست شما به دست ما برسد.</p>
@@ -216,7 +216,7 @@ export const ContactSection: React.FC = () => {
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div className="space-y-1.5">
                       <label htmlFor="contact-name" className="text-xs text-slate-700 font-medium block">
-                        نام و نام خانوادگی <span className="text-amber-600">*</span>
+                        نام و نام خانوادگی <span className="text-amber-700">*</span>
                       </label>
                       <input
                         id="contact-name"
@@ -225,13 +225,13 @@ export const ContactSection: React.FC = () => {
                         placeholder="مثال: علی رضایی"
                         value={formData.name}
                         onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                        className="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-slate-900 text-xs sm:text-sm placeholder:text-slate-400 focus:outline-none focus:border-amber-500 focus:bg-white transition-colors"
+                        className="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-slate-900 text-sm placeholder:text-slate-600 focus:outline-none focus:border-amber-500 focus:bg-white transition-colors"
                       />
                     </div>
 
                     <div className="space-y-1.5">
                       <label htmlFor="contact-phone" className="text-xs text-slate-700 font-medium block">
-                        شماره تماس همراه <span className="text-amber-600">*</span>
+                        شماره تماس همراه <span className="text-amber-700">*</span>
                       </label>
                       <input
                         id="contact-phone"
@@ -245,10 +245,10 @@ export const ContactSection: React.FC = () => {
                         aria-describedby={phoneError ? 'contact-phone-error' : undefined}
                         inputMode="tel"
                         autoComplete="tel"
-                        className="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-slate-900 text-xs sm:text-sm placeholder:text-slate-400 focus:outline-none focus:border-amber-500 focus:bg-white transition-colors text-right"
+                        className="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-slate-900 text-sm placeholder:text-slate-600 focus:outline-none focus:border-amber-500 focus:bg-white transition-colors text-right"
                       />
                       {phoneError && (
-                        <p id="contact-phone-error" className="text-[11px] text-red-600">{phoneError}</p>
+                        <p id="contact-phone-error" className="text-xs text-red-600">{phoneError}</p>
                       )}
                     </div>
                   </div>
@@ -264,7 +264,7 @@ export const ContactSection: React.FC = () => {
                         placeholder="مثال: دماوند، گیلاوند، آبسرد، فیروزکوه، تهران، مازندران..."
                         value={formData.location}
                         onChange={(e) => setFormData({ ...formData, location: e.target.value })}
-                        className="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-slate-900 text-xs sm:text-sm placeholder:text-slate-400 focus:outline-none focus:border-amber-500 focus:bg-white transition-colors"
+                        className="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-slate-900 text-sm placeholder:text-slate-600 focus:outline-none focus:border-amber-500 focus:bg-white transition-colors"
                       />
                     </div>
 
@@ -276,7 +276,7 @@ export const ContactSection: React.FC = () => {
                         id="contact-property-type"
                         value={formData.propertyType}
                         onChange={(e) => setFormData({ ...formData, propertyType: e.target.value })}
-                        className="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-slate-900 text-xs sm:text-sm focus:outline-none focus:border-amber-500 focus:bg-white transition-colors"
+                        className="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-slate-900 text-sm focus:outline-none focus:border-amber-500 focus:bg-white transition-colors"
                       >
                         {PROPERTY_TYPES.map((type) => (
                           <option key={type} value={type}>{type}</option>
@@ -295,13 +295,13 @@ export const ContactSection: React.FC = () => {
                       placeholder="مثال: برای ویلا با ۲ کولر گازی، یخچال و پمپ آب استخر سیستم مستقل از شبکه می‌خواهم..."
                       value={formData.message}
                       onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                      className="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-slate-900 text-xs sm:text-sm placeholder:text-slate-400 focus:outline-none focus:border-amber-500 focus:bg-white transition-colors resize-none"
+                      className="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-slate-900 text-sm placeholder:text-slate-600 focus:outline-none focus:border-amber-500 focus:bg-white transition-colors resize-none"
                     ></textarea>
                   </div>
 
                   <button
                     type="submit"
-                    className="w-full py-3.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs sm:text-sm shadow-xs hover:shadow transition-all flex items-center justify-center gap-2 cursor-pointer"
+                    className="w-full py-3.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-sm shadow-xs hover:shadow transition-all flex items-center justify-center gap-2 cursor-pointer"
                     id="contact-form-submit"
                   >
                     <MessageCircle className="w-4 h-4" />
@@ -316,10 +316,10 @@ export const ContactSection: React.FC = () => {
             <div className="bg-white border border-slate-200/90 rounded-2xl p-5 space-y-3 shadow-xs">
               <div className="flex items-center justify-between">
                 <div className="flex items-center gap-2">
-                  <Navigation className="w-4 h-4 text-amber-600" />
-                  <h3 className="text-xs sm:text-sm font-bold text-slate-950">موقعیت دفتر مرکزی {siteContent.company.nameFa}</h3>
+                  <Navigation className="w-4 h-4 text-amber-700" />
+                  <h3 className="text-sm font-bold text-slate-950">موقعیت دفتر مرکزی {siteContent.company.nameFa}</h3>
                 </div>
-                <span className="text-[11px] text-slate-500">پلاک ۳۳۵، سه‌راه گیلاوند</span>
+                <span className="text-xs text-slate-600">پلاک ۳۳۵، سه‌راه گیلاوند</span>
               </div>
 
               {/* Styled Map Container */}
@@ -331,15 +331,15 @@ export const ContactSection: React.FC = () => {
                     <MapPin className="w-4 h-4" />
                   </div>
                   <div className="text-xs font-bold text-slate-950">دفتر مهندسی {siteContent.company.nameFa}</div>
-                  <div className="text-[11px] text-slate-600">{siteContent.company.address}</div>
+                  <div className="text-xs text-slate-600">{siteContent.company.address}</div>
                   <a
                     href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(siteContent.company.address)}`}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 px-3 py-1 rounded-md bg-white text-slate-800 text-[11px] font-semibold border border-slate-200 hover:bg-slate-50 transition-colors shadow-xs"
+                    className="inline-flex items-center gap-1.5 px-3 py-1 rounded-md min-h-11 bg-white text-slate-800 text-xs font-semibold border border-slate-200 hover:bg-slate-50 transition-colors shadow-xs"
                     title={`مسیریابی دفتر ${siteContent.company.nameFa} در نقشه گوگل`}
                   >
-                    <Navigation className="w-3 h-3 text-amber-600" />
+                    <Navigation className="w-3 h-3 text-amber-700" />
                     <span>مسیریابی در نقشه گوگل</span>
                   </a>
                 </div>

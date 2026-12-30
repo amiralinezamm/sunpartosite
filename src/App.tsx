@@ -12,11 +12,11 @@ import { TestimonialsSection } from './components/TestimonialsSection';
 import { FAQSection } from './components/FAQSection';
 import { ContactSection } from './components/ContactSection';
 import { Footer } from './components/Footer';
-import { FloatingWhatsApp } from './components/FloatingWhatsApp';
+import { QuickContact } from './components/QuickContact';
 
 export default function App() {
   return (
-    <div className="min-h-screen bg-white text-slate-900 selection:bg-amber-400 selection:text-slate-950 font-['Diodrum_Arabic',Tahoma,sans-serif]">
+    <div className="min-h-screen pb-[calc(4rem+env(safe-area-inset-bottom))] lg:pb-0 bg-white text-slate-900 selection:bg-amber-400 selection:text-slate-950 font-['Diodrum_Arabic',Tahoma,sans-serif]">
       {/* Sticky Header */}
       <Header />
 
@@ -59,8 +59,8 @@ export default function App() {
       {/* Footer */}
       <Footer />
 
-      {/* Persistent Floating WhatsApp and Call CTA */}
-      <FloatingWhatsApp />
+      {/* Fixed contact bar (mobile) / margin buttons (wide desktop) */}
+      <QuickContact />
     </div>
   );
 }

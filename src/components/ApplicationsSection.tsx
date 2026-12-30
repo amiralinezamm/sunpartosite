@@ -46,7 +46,7 @@ export const ApplicationsSection: React.FC = () => {
         {/* Section Heading & Educational Intro */}
         <div className="text-center max-w-3xl mx-auto mb-14 space-y-3">
           <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-50 text-amber-900 text-xs font-bold border border-amber-200 shadow-xs">
-            <Info className="w-3.5 h-3.5 text-amber-600" />
+            <Info className="w-3.5 h-3.5 text-amber-700" />
             <span>راهنمای کاربردی و جامع انرژی خورشیدی</span>
           </div>
           <h2 id="applications-heading" className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-slate-950 tracking-tight">
@@ -81,7 +81,7 @@ export const ApplicationsSection: React.FC = () => {
                 }`}
               >
                 <div className={`p-2 rounded-xl ${
-                  isSelected ? 'bg-slate-950 text-amber-400' : 'bg-white text-amber-600 shadow-xs border border-slate-200/60'
+                  isSelected ? 'bg-slate-950 text-amber-400' : 'bg-white text-amber-700 shadow-xs border border-slate-200/60'
                 }`}>
                   {getIcon(cat.icon)}
                 </div>
@@ -89,7 +89,7 @@ export const ApplicationsSection: React.FC = () => {
                   <span className={`block text-sm sm:text-base font-bold ${isSelected ? 'text-slate-950' : 'text-slate-900'}`}>
                     {cat.title}
                   </span>
-                  <p className={`text-[11px] mt-0.5 line-clamp-1 ${isSelected ? 'text-slate-900 font-medium' : 'text-slate-500'}`}>
+                  <p className={`text-xs mt-0.5 line-clamp-1 ${isSelected ? 'text-slate-900 font-medium' : 'text-slate-600'}`}>
                     {cat.tagline}
                   </p>
                 </div>
@@ -112,7 +112,7 @@ export const ApplicationsSection: React.FC = () => {
               
               <div className="space-y-2">
                 <div className="inline-flex items-center gap-1.5 text-xs font-semibold text-amber-800 bg-amber-50 px-3 py-1 rounded-full border border-amber-200">
-                  <Zap className="w-3.5 h-3.5 text-amber-600" />
+                  <Zap className="w-3.5 h-3.5 text-amber-700" />
                   <span>ظرفیت پیشنهادی استاندارد: {activeCategory.suitableCapacity}</span>
                 </div>
                 <h3 className="text-xl sm:text-2xl font-black text-slate-950">
@@ -125,13 +125,13 @@ export const ApplicationsSection: React.FC = () => {
 
               {/* Key Benefits List */}
               <div className="space-y-2.5 pt-1">
-                <h4 className="text-xs font-bold text-slate-500 uppercase tracking-wider">
+                <h4 className="text-xs font-bold text-slate-600 uppercase tracking-wider">
                   مزایای کلیدی این سیستم:
                 </h4>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
                   {activeCategory.keyBenefits.map((benefit, i) => (
-                    <div key={i} className="flex items-start gap-2 bg-white p-3 rounded-xl border border-slate-200/80 text-xs sm:text-sm text-slate-700 shadow-xs">
-                      <CheckCircle2 className="w-4 h-4 text-amber-600 shrink-0 mt-0.5" />
+                    <div key={i} className="flex items-start gap-2 bg-white p-3 rounded-xl border border-slate-200/80 text-sm text-slate-700 shadow-xs">
+                      <CheckCircle2 className="w-4 h-4 text-amber-700 shrink-0 mt-0.5" />
                       <span>{benefit}</span>
                     </div>
                   ))}
@@ -139,7 +139,7 @@ export const ApplicationsSection: React.FC = () => {
               </div>
 
               {/* Economic Insight Box */}
-              <div className="p-4 rounded-xl bg-white border border-slate-200/90 text-xs sm:text-sm text-slate-700 space-y-1 shadow-xs">
+              <div className="p-4 rounded-xl bg-white border border-slate-200/90 text-sm text-slate-700 space-y-1 shadow-xs">
                 <div className="text-slate-900 font-bold flex items-center gap-1.5">
                   <Sun className="w-4 h-4 text-amber-500" />
                   <span>تحلیل اقتصادی و بازگشت سرمایه:</span>
@@ -155,7 +155,7 @@ export const ApplicationsSection: React.FC = () => {
                   href={`${COMPANY_INFO.whatsappUrl}?text=${encodeURIComponent(`سلام مهندس نظام الشعرایی، در مورد سیستم برق خورشیدی برای ${activeCategory.title} مشاوره و استعلام قیمت می‌خواستم.`)}`}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs sm:text-sm shadow-xs hover:shadow transition-all"
+                  className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-sm shadow-xs hover:shadow transition-all"
                   title={`استعلام هزینه سیستم خورشیدی برای ${activeCategory.title}`}
                 >
                   <span>استعلام هزینه سیستم {activeCategory.title}</span>
@@ -164,7 +164,7 @@ export const ApplicationsSection: React.FC = () => {
 
                 <a
                   href={`tel:${COMPANY_INFO.phone}`}
-                  className="inline-flex items-center gap-2 px-4 py-3 rounded-xl bg-white hover:bg-slate-100 text-slate-700 text-xs sm:text-sm border border-slate-200 font-medium transition-colors"
+                  className="inline-flex items-center gap-2 px-4 py-3 rounded-xl bg-white hover:bg-slate-100 text-slate-700 text-sm border border-slate-200 font-medium transition-colors"
                   title={`تماس با شرکت ${COMPANY_INFO.name}`}
                 >
                   <span>تماس با {COMPANY_INFO.manager}</span>
@@ -187,7 +187,7 @@ export const ApplicationsSection: React.FC = () => {
                   className="w-full h-full object-cover object-center group-hover:scale-103 transition-transform duration-500"
                 />
                 <div className="absolute bottom-3 right-3 left-3 p-3 rounded-xl bg-white/90 backdrop-blur-md border border-slate-200 text-right shadow-xs">
-                  <div className="text-[11px] text-amber-700 font-semibold">کاربری ایده‌آل:</div>
+                  <div className="text-xs text-amber-700 font-semibold">کاربری ایده‌آل:</div>
                   <div className="text-xs text-slate-900 font-bold">{activeCategory.idealFor}</div>
                 </div>
               </div>

@@ -27,7 +27,7 @@ export const FAQSection: React.FC = () => {
         {/* Section Heading */}
         <div className="text-center mb-14 space-y-3">
           <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-50 text-amber-900 text-xs font-bold border border-amber-200 shadow-xs">
-            <HelpCircle className="w-3.5 h-3.5 text-amber-600" />
+            <HelpCircle className="w-3.5 h-3.5 text-amber-700" />
             <span>پاسخ به ابهامات متداول</span>
           </div>
           <h2 id="faq-heading" className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-slate-950 tracking-tight">
@@ -84,7 +84,7 @@ export const FAQSection: React.FC = () => {
                     </h3>
                   </div>
                   <div className={`w-8 h-8 rounded-full flex items-center justify-center shrink-0 transition-transform duration-300 ${
-                    isOpen ? 'bg-amber-500 text-slate-950 rotate-180' : 'bg-slate-200/70 text-slate-500'
+                    isOpen ? 'bg-amber-500 text-slate-950 rotate-180' : 'bg-slate-200/70 text-slate-600'
                   }`}>
                     <ChevronDown className="w-4 h-4" />
                   </div>
@@ -95,7 +95,7 @@ export const FAQSection: React.FC = () => {
                   role="region"
                   aria-labelledby={`faq-btn-${faq.id}`}
                   hidden={!isOpen}
-                  className="px-5 pb-6 pt-1 sm:px-6 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-100"
+                  className="px-5 pb-6 pt-1 sm:px-6 text-sm text-slate-600 leading-relaxed border-t border-slate-100"
                 >
                   <p className="font-normal">{faq.answer}</p>
                 </div>
@@ -115,7 +115,7 @@ export const FAQSection: React.FC = () => {
             href={COMPANY_INFO.whatsappUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs sm:text-sm shadow-xs transition-all"
+            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-sm shadow-xs transition-all"
             title="ارسال سوال در واتساپ"
           >
             <MessageCircle className="w-4 h-4" />
@@ -123,7 +123,7 @@ export const FAQSection: React.FC = () => {
           </a>
           <a
             href={`tel:${COMPANY_INFO.phone}`}
-            className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs sm:text-sm border border-white/20 font-semibold"
+            className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white text-sm border border-white/20 font-semibold"
             title={`تماس با شرکت ${siteContent.company.nameFa}`}
           >
             <Phone className="w-4 h-4 text-amber-400" />

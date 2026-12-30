@@ -45,7 +45,7 @@ export const Hero: React.FC = () => {
             <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[3.1rem] font-black text-slate-950 leading-[1.25] md:leading-[1.18] tracking-tight">
               {siteContent.company.tagline}
               <br />
-              <span className="text-amber-600 relative inline-block text-2xl sm:text-3xl md:text-4xl lg:text-[2.7rem] font-extrabold mt-1">
+              <span className="text-amber-700 relative inline-block text-2xl sm:text-3xl md:text-4xl lg:text-[2.7rem] font-extrabold mt-1">
                 طراحی و اجرای تخصصی سیستم‌های برق خورشیدی
               </span>
             </h1>
@@ -57,21 +57,21 @@ export const Hero: React.FC = () => {
             </p>
 
             {/* Clean Feature Highlights with Rich Keywords */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-1 text-xs sm:text-sm text-slate-700">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-1 text-sm text-slate-700">
               <div className="flex items-center gap-2 bg-slate-50 p-2.5 rounded-xl border border-slate-200/70">
-                <CheckCircle2 className="w-4 h-4 text-amber-600 shrink-0" />
+                <CheckCircle2 className="w-4 h-4 text-amber-700 shrink-0" />
                 <span>برق ۲۴ ساعته پایدار بدون صدا و سوخت ژنراتور</span>
               </div>
               <div className="flex items-center gap-2 bg-slate-50 p-2.5 rounded-xl border border-slate-200/70">
-                <CheckCircle2 className="w-4 h-4 text-amber-600 shrink-0" />
+                <CheckCircle2 className="w-4 h-4 text-amber-700 shrink-0" />
                 <span>پنل‌های معتبر بین‌المللی JA Solar، Jinko و Trina</span>
               </div>
               <div className="flex items-center gap-2 bg-slate-50 p-2.5 rounded-xl border border-slate-200/70">
-                <CheckCircle2 className="w-4 h-4 text-amber-600 shrink-0" />
+                <CheckCircle2 className="w-4 h-4 text-amber-700 shrink-0" />
                 <span>پوشش کامل مناطق {siteContent.serviceAreas.join('، ')}</span>
               </div>
               <div className="flex items-center gap-2 bg-slate-50 p-2.5 rounded-xl border border-slate-200/70">
-                <CheckCircle2 className="w-4 h-4 text-amber-600 shrink-0" />
+                <CheckCircle2 className="w-4 h-4 text-amber-700 shrink-0" />
                 <span>{siteContent.warranty.afterSalesService} و پشتیبانی مداوم</span>
               </div>
             </div>
@@ -103,27 +103,27 @@ export const Hero: React.FC = () => {
               <a
                 href="#portfolio"
                 onClick={scrollToPortfolio}
-                className="inline-flex items-center justify-center gap-2 px-4 py-3.5 rounded-xl bg-white hover:bg-slate-50 text-slate-800 font-semibold text-xs sm:text-sm border border-slate-200 transition-all shadow-xs"
+                className="inline-flex items-center justify-center gap-2 px-4 py-3.5 rounded-xl bg-white hover:bg-slate-50 text-slate-800 font-semibold text-sm border border-slate-200 transition-all shadow-xs"
                 id="hero-portfolio-btn"
                 title="مشاهده نمونه‌کارها"
               >
                 <span>نمونه‌کارها</span>
-                <ArrowDown className="w-4 h-4 text-slate-500" />
+                <ArrowDown className="w-4 h-4 text-slate-600" />
               </a>
             </div>
 
             {/* Direct Phone & Trust Note */}
-            <div className="flex flex-wrap items-center gap-3 text-xs text-slate-500 pt-1">
+            <div className="flex flex-wrap items-center gap-3 text-xs text-slate-600 pt-1">
               <span>پاسخگویی مستقیم {siteContent.about.ceoName}:</span>
               <a 
                 href={`tel:${COMPANY_INFO.phone}`} 
-                className="text-amber-700 hover:text-amber-800 font-bold font-mono text-sm tracking-wider"
+                className="inline-flex min-h-11 items-center text-amber-700 hover:text-amber-800 font-bold font-mono text-sm tracking-wider"
                 title={`تماس تلفنی با ${siteContent.company.nameFa}`}
               >
                 {COMPANY_INFO.phoneDisplay}
               </a>
               <span className="text-slate-300" aria-hidden="true">|</span>
-              <span className="text-slate-500">{siteContent.company.address}</span>
+              <span className="text-slate-600">{siteContent.company.address}</span>
             </div>
 
           </div>
@@ -159,7 +159,7 @@ export const Hero: React.FC = () => {
                 </div>
 
                 {/* Floating System Status Pill */}
-                <div className="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-800 border border-emerald-200 text-[11px] font-medium flex items-center gap-1.5 shadow-sm z-20">
+                <div className="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-800 border border-emerald-200 text-xs font-medium flex items-center gap-1.5 shadow-sm z-20">
                   <span className="w-2 h-2 rounded-full bg-emerald-500" />
                   <span>بازدید و مشاوره در محل</span>
                 </div>
@@ -174,7 +174,7 @@ export const Hero: React.FC = () => {
               </div>
               <div className="text-right">
                 <div className="text-xs font-bold text-slate-900">تضمین اصالت تجهیزات</div>
-                <div className="text-[11px] text-slate-500">نظارت {siteContent.about.ceoName}</div>
+                <div className="text-xs text-slate-600">نظارت {siteContent.about.ceoName}</div>
               </div>
             </div>
 
@@ -203,26 +203,26 @@ export const Hero: React.FC = () => {
                       </div>
                     ) : metric.display ? (
                       <div className="flex items-baseline gap-1.5 mb-1">
-                        <span className="text-2xl sm:text-3xl font-black text-amber-600 tracking-tight font-sans">
+                        <span className="text-2xl sm:text-3xl font-black text-amber-700 tracking-tight font-sans">
                           {metric.display}
                         </span>
                       </div>
                     ) : (
                       <div className="flex items-baseline gap-1.5 mb-1">
-                        <span className="text-2xl sm:text-3xl md:text-4xl font-black text-amber-600 tracking-tight font-sans">
+                        <span className="text-2xl sm:text-3xl md:text-4xl font-black text-amber-700 tracking-tight font-sans">
                           {Number(metric.value).toLocaleString('fa-IR')}
                         </span>
-                        <span className="text-xs sm:text-sm font-bold text-slate-700">
+                        <span className="text-sm font-bold text-slate-700">
                           {metric.suffix}
                         </span>
                       </div>
                     )}
                   </div>
                   <div>
-                    <div className="text-xs sm:text-sm font-bold text-slate-900 mb-1">
+                    <div className="text-sm font-bold text-slate-900 mb-1">
                       {metric.title}
                     </div>
-                    <p className="text-[11px] sm:text-xs text-slate-500 leading-snug">
+                    <p className="text-sm text-slate-600 leading-snug">
                       {metric.subtitle}
                     </p>
                   </div>

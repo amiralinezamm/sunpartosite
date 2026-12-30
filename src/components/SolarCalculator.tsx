@@ -377,7 +377,7 @@ ${indHasCctv ? `- سیستم امنیتی و نظارت تصویری سوله: �
         {/* Section Heading */}
         <div className="text-center max-w-3xl mx-auto mb-14 space-y-3">
           <div className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-amber-100 text-amber-900 text-xs font-bold border border-amber-300 shadow-xs">
-            <Calculator className="w-3.5 h-3.5 text-amber-600" />
+            <Calculator className="w-3.5 h-3.5 text-amber-700" />
             <span>ابزار برآورد هوشمند و رایگان مهندسی</span>
           </div>
           <h2 id="calculator-heading" className="text-2xl sm:text-3xl md:text-4xl font-black text-slate-950 tracking-tight">
@@ -427,14 +427,14 @@ ${indHasCctv ? `- سیستم امنیتی و نظارت تصویری سوله: �
                   <button
                     key={item.id}
                     onClick={() => setPropertyType(item.id as PropertyCategory)}
-                    className={`py-3.5 px-3 rounded-xl text-center transition-all border text-xs sm:text-sm cursor-pointer flex flex-col items-center justify-center gap-1 ${
+                    className={`py-3.5 px-3 rounded-xl text-center transition-all border text-sm cursor-pointer flex flex-col items-center justify-center gap-1 ${
                       propertyType === item.id
                         ? 'bg-amber-500 text-slate-950 border-amber-400 font-bold shadow-xs ring-1 ring-amber-400'
                         : 'bg-slate-50 text-slate-700 border-slate-200/80 hover:bg-slate-100/80 font-medium'
                     }`}
                   >
                     <span className="font-bold">{item.title}</span>
-                    <span className={`text-[11px] ${propertyType === item.id ? 'text-slate-900/80' : 'text-slate-500'}`}>
+                    <span className={`text-xs ${propertyType === item.id ? 'text-slate-900/80' : 'text-slate-600'}`}>
                       {item.subtitle}
                     </span>
                   </button>
@@ -454,18 +454,18 @@ ${indHasCctv ? `- سیستم امنیتی و نظارت تصویری سوله: �
                     <span className="w-2 h-2 rounded-full bg-amber-500"></span>
                     ۲. وسایل برقی ویلا / منزل مسکونی را مشخص کنید:
                   </span>
-                  <span className="text-[11px] font-normal text-slate-500">محاسبه بر مبنای توان واقعی</span>
+                  <span className="text-xs font-normal text-slate-600">محاسبه بر مبنای توان واقعی</span>
                 </label>
 
                 {/* Lighting with +/- Counter */}
-                <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/90 flex items-center justify-between gap-4">
+                <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/90 flex flex-wrap items-center justify-between gap-4">
                   <div className="flex items-center gap-2.5">
                     <div className="w-8 h-8 rounded-lg bg-amber-100 text-amber-800 flex items-center justify-center shrink-0">
-                      <Lightbulb className="w-4 h-4 text-amber-600" />
+                      <Lightbulb className="w-4 h-4 text-amber-700" />
                     </div>
                     <div>
-                      <div className="text-xs sm:text-sm font-bold text-slate-900">روشنایی (لامپ‌های کم‌مصرف LED)</div>
-                      <div className="text-[11px] text-slate-500">میانگین ۱۰ وات به ازای هر شعله</div>
+                      <div className="text-sm font-bold text-slate-900">روشنایی (لامپ‌های کم‌مصرف LED)</div>
+                      <div className="text-xs text-slate-600">میانگین ۱۰ وات به ازای هر شعله</div>
                     </div>
                   </div>
                   
@@ -473,7 +473,7 @@ ${indHasCctv ? `- سیستم امنیتی و نظارت تصویری سوله: �
                     <button
                       type="button"
                       onClick={() => setResLamps(Math.max(0, resLamps - 2))}
-                      className="w-7 h-7 rounded-lg bg-slate-100 hover:bg-amber-100 hover:text-amber-900 text-slate-700 flex items-center justify-center transition-colors cursor-pointer"
+                      className="w-11 h-11 rounded-lg bg-slate-100 hover:bg-amber-100 hover:text-amber-900 text-slate-700 flex items-center justify-center transition-colors cursor-pointer"
                       title="کاهش تعداد لامپ"
                     >
                       <Minus className="w-3.5 h-3.5" />
@@ -484,12 +484,12 @@ ${indHasCctv ? `- سیستم امنیتی و نظارت تصویری سوله: �
                     <button
                       type="button"
                       onClick={() => setResLamps(Math.min(60, resLamps + 2))}
-                      className="w-7 h-7 rounded-lg bg-slate-100 hover:bg-amber-100 hover:text-amber-900 text-slate-700 flex items-center justify-center transition-colors cursor-pointer"
+                      className="w-11 h-11 rounded-lg bg-slate-100 hover:bg-amber-100 hover:text-amber-900 text-slate-700 flex items-center justify-center transition-colors cursor-pointer"
                       title="افزایش تعداد لامپ"
                     >
                       <Plus className="w-3.5 h-3.5" />
                     </button>
-                    <span className="text-[11px] text-slate-500 pr-1">شعله</span>
+                    <span className="text-xs text-slate-600 pr-1">شعله</span>
                   </div>
                 </div>
 
@@ -498,14 +498,14 @@ ${indHasCctv ? `- سیستم امنیتی و نظارت تصویری سوله: �
                   <div className="flex items-center justify-between">
                     <div className="flex items-center gap-2.5">
                       <div className="w-8 h-8 rounded-lg bg-amber-100 text-amber-800 flex items-center justify-center shrink-0">
-                        <Refrigerator className="w-4 h-4 text-amber-600" />
+                        <Refrigerator className="w-4 h-4 text-amber-700" />
                       </div>
                       <div>
-                        <div className="text-xs sm:text-sm font-bold text-slate-900">یخچال و فریزر ۲۴ ساعته</div>
-                        <div className="text-[11px] text-slate-500">کارکرد دائمی شبانه‌روزی</div>
+                        <div className="text-sm font-bold text-slate-900">یخچال و فریزر ۲۴ ساعته</div>
+                        <div className="text-xs text-slate-600">کارکرد دائمی شبانه‌روزی</div>
                       </div>
                     </div>
-                    <label className="relative inline-flex items-center cursor-pointer">
+                    <label className="relative inline-flex items-center cursor-pointer before:absolute before:-inset-2.5">
                       <input
                         type="checkbox"
                         checked={resHasFridge}
@@ -520,7 +520,7 @@ ${indHasCctv ? `- سیستم امنیتی و نظارت تصویری سوله: �
                   {resHasFridge && (
                     <div className="pt-2 border-t border-slate-200/80 grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
                       <div>
-                        <span className="text-slate-600 block mb-1 font-medium text-[11px]">وضعیت دستگاه:</span>
+                        <span className="text-slate-600 block mb-1 font-medium text-xs">وضعیت دستگاه:</span>
                         <div className="flex gap-2">
                           <button
                             type="button"
@@ -548,7 +548,7 @@ ${indHasCctv ? `- سیستم امنیتی و نظارت تصویری سوله: �
                       </div>
 
                       <div>
-                        <span className="text-slate-600 block mb-1 font-medium text-[11px]">اندازه یخچال:</span>
+                        <span className="text-slate-600 block mb-1 font-medium text-xs">اندازه یخچال:</span>
                         <div className="flex gap-2">
                           <button
                             type="button"
@@ -583,14 +583,14 @@ ${indHasCctv ? `- سیستم امنیتی و نظارت تصویری سوله: �
                   <div className="flex items-center justify-between">
                     <div className="flex items-center gap-2.5">
                       <div className="w-8 h-8 rounded-lg bg-amber-100 text-amber-800 flex items-center justify-center shrink-0">
-                        <Tv className="w-4 h-4 text-amber-600" />
+                        <Tv className="w-4 h-4 text-amber-700" />
                       </div>
                       <div>
-                        <div className="text-xs sm:text-sm font-bold text-slate-900">تلویزیون و سیستم صوتی</div>
-                        <div className="text-[11px] text-slate-500">میانگین ۵ ساعت در شبانه‌روز</div>
+                        <div className="text-sm font-bold text-slate-900">تلویزیون و سیستم صوتی</div>
+                        <div className="text-xs text-slate-600">میانگین ۵ ساعت در شبانه‌روز</div>
                       </div>
                     </div>
-                    <label className="relative inline-flex items-center cursor-pointer">
+                    <label className="relative inline-flex items-center cursor-pointer before:absolute before:-inset-2.5">
                       <input
                         type="checkbox"
                         checked={resHasTv}
@@ -604,7 +604,7 @@ ${indHasCctv ? `- سیستم امنیتی و نظارت تصویری سوله: �
 
                   {resHasTv && (
                     <div className="pt-2 border-t border-slate-200/80">
-                      <span className="text-slate-600 block mb-1.5 font-medium text-[11px]">اندازه صفحه نمایش:</span>
+                      <span className="text-slate-600 block mb-1.5 font-medium text-xs">اندازه صفحه نمایش:</span>
                       <div className="grid grid-cols-3 gap-2 text-xs">
                         {[
                           { id: 'small', label: 'کوچک (تا ۴۳ اینچ)' },
@@ -634,14 +634,14 @@ ${indHasCctv ? `- سیستم امنیتی و نظارت تصویری سوله: �
                   <div className="flex items-center justify-between">
                     <div className="flex items-center gap-2.5">
                       <div className="w-8 h-8 rounded-lg bg-amber-100 text-amber-800 flex items-center justify-center shrink-0">
-                        <Droplets className="w-4 h-4 text-amber-600" />
+                        <Droplets className="w-4 h-4 text-amber-700" />
                       </div>
                       <div>
-                        <div className="text-xs sm:text-sm font-bold text-slate-900">پمپ آب مصرفی ساختمان یا استخر</div>
-                        <div className="text-[11px] text-slate-500">جریان استارت راه‌اندازی در محاسبات لحاظ می‌شود</div>
+                        <div className="text-sm font-bold text-slate-900">پمپ آب مصرفی ساختمان یا استخر</div>
+                        <div className="text-xs text-slate-600">جریان استارت راه‌اندازی در محاسبات لحاظ می‌شود</div>
                       </div>
                     </div>
-                    <label className="relative inline-flex items-center cursor-pointer">
+                    <label className="relative inline-flex items-center cursor-pointer before:absolute before:-inset-2.5">
                       <input
                         type="checkbox"
                         checked={resHasPump}
@@ -655,7 +655,7 @@ ${indHasCctv ? `- سیستم امنیتی و نظارت تصویری سوله: �
 
                   {resHasPump && (
                     <div className="pt-2 border-t border-slate-200/80">
-                      <span className="text-slate-600 block mb-1.5 font-medium text-[11px]">توان پمپ آب:</span>
+                      <span className="text-slate-600 block mb-1.5 font-medium text-xs">توان پمپ آب:</span>
                       <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs">
                         {[
                           { id: '0.5', label: 'نیم اسب (0.5 HP)' },
@@ -667,7 +667,7 @@ ${indHasCctv ? `- سیستم امنیتی و نظارت تصویری سوله: �
                             key={p.id}
                             type="button"
                             onClick={() => setResPumpPower(p.id as any)}
-                            className={`py-1.5 px-2 rounded-lg text-center border cursor-pointer text-[11px] sm:text-xs ${
+                            className={`py-1.5 px-2 rounded-lg text-center border cursor-pointer text-xs ${
                               resPumpPower === p.id
                                 ? 'bg-amber-500 text-slate-950 font-bold border-amber-400 shadow-2xs'
                                 : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-50'
@@ -686,14 +686,14 @@ ${indHasCctv ? `- سیستم امنیتی و نظارت تصویری سوله: �
                   <div className="flex items-center justify-between">
                     <div className="flex items-center gap-2.5">
                       <div className="w-8 h-8 rounded-lg bg-amber-100 text-amber-800 flex items-center justify-center shrink-0">
-                        <Wind className="w-4 h-4 text-amber-600" />
+                        <Wind className="w-4 h-4 text-amber-700" />
                       </div>
                       <div>
-                        <div className="text-xs sm:text-sm font-bold text-slate-900">سیستم سرمایشی / کولر</div>
-                        <div className="text-[11px] text-slate-500">کولر آبی یا اسپلیت گازی</div>
+                        <div className="text-sm font-bold text-slate-900">سیستم سرمایشی / کولر</div>
+                        <div className="text-xs text-slate-600">کولر آبی یا اسپلیت گازی</div>
                       </div>
                     </div>
-                    <label className="relative inline-flex items-center cursor-pointer">
+                    <label className="relative inline-flex items-center cursor-pointer before:absolute before:-inset-2.5">
                       <input
                         type="checkbox"
                         checked={resHasCooler}
@@ -708,7 +708,7 @@ ${indHasCctv ? `- سیستم امنیتی و نظارت تصویری سوله: �
                   {resHasCooler && (
                     <div className="pt-2 border-t border-slate-200/80 space-y-3">
                       <div>
-                        <span className="text-slate-600 block mb-1.5 font-medium text-[11px]">نوع کولر را مشخص کنید:</span>
+                        <span className="text-slate-600 block mb-1.5 font-medium text-xs">نوع کولر را مشخص کنید:</span>
                         <div className="grid grid-cols-2 gap-2 text-xs">
                           <button
                             type="button"
@@ -737,7 +737,7 @@ ${indHasCctv ? `- سیستم امنیتی و نظارت تصویری سوله: �
 
                       {resCoolerType === 'water' ? (
                         <div>
-                          <span className="text-slate-600 block mb-1.5 font-medium text-[11px]">ظرفیت هوادهی کولر آبی:</span>
+                          <span className="text-slate-600 block mb-1.5 font-medium text-xs">ظرفیت هوادهی کولر آبی:</span>
                           <div className="grid grid-cols-3 gap-2 text-xs">
                             {[
                               { id: '3500', label: 'مدل ۳۵۰۰' },
@@ -761,7 +761,7 @@ ${indHasCctv ? `- سیستم امنیتی و نظارت تصویری سوله: �
                         </div>
                       ) : (
                         <div>
-                          <span className="text-slate-600 block mb-1.5 font-medium text-[11px]">ظرفیت سرمایش کولر گازی (BTU):</span>
+                          <span className="text-slate-600 block mb-1.5 font-medium text-xs">ظرفیت سرمایش کولر گازی (BTU):</span>
                           <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs">
                             {[
                               { id: '12000', label: '۱۲۰۰۰ (۱۲ هزار)' },
@@ -773,7 +773,7 @@ ${indHasCctv ? `- سیستم امنیتی و نظارت تصویری سوله: �
                                 key={c.id}
                                 type="button"
                                 onClick={() => setResGasCoolerPower(c.id as any)}
-                                className={`py-1.5 px-2 rounded-lg text-center border cursor-pointer text-[11px] sm:text-xs ${
+                                className={`py-1.5 px-2 rounded-lg text-center border cursor-pointer text-xs ${
                                   resGasCoolerPower === c.id
                                     ? 'bg-amber-500 text-slate-950 font-bold border-amber-400 shadow-2xs'
                                     : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-50'
@@ -793,14 +793,14 @@ ${indHasCctv ? `- سیستم امنیتی و نظارت تصویری سوله: �
                 <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/90 flex items-center justify-between">
                   <div className="flex items-center gap-2.5">
                     <div className="w-8 h-8 rounded-lg bg-amber-100 text-amber-800 flex items-center justify-center shrink-0">
-                      <Shield className="w-4 h-4 text-amber-600" />
+                      <Shield className="w-4 h-4 text-amber-700" />
                     </div>
                     <div>
-                      <div className="text-xs sm:text-sm font-bold text-slate-900">دوربین مداربسته و مودم اینترنت</div>
-                      <div className="text-[11px] text-slate-500">پایش امنیتی ۲۴ ساعته از راه دور</div>
+                      <div className="text-sm font-bold text-slate-900">دوربین مداربسته و مودم اینترنت</div>
+                      <div className="text-xs text-slate-600">پایش امنیتی ۲۴ ساعته از راه دور</div>
                     </div>
                   </div>
-                  <label className="relative inline-flex items-center cursor-pointer">
+                  <label className="relative inline-flex items-center cursor-pointer before:absolute before:-inset-2.5">
                     <input
                       type="checkbox"
                       checked={resHasSecurity}
@@ -825,21 +825,21 @@ ${indHasCctv ? `- سیستم امنیتی و نظارت تصویری سوله: �
                     <span className="w-2 h-2 rounded-full bg-amber-500"></span>
                     ۲. تجهیزات و وسایل اداری و شرکتی را مشخص کنید:
                   </span>
-                  <span className="text-[11px] font-normal text-slate-500">تعداد کامپیوترها و مانیتورها تعیین‌کننده است</span>
+                  <span className="text-xs font-normal text-slate-600">تعداد کامپیوترها و مانیتورها تعیین‌کننده است</span>
                 </label>
 
                 {/* 1. Desktop Computers & Monitors (Very Important!) */}
-                <div className="p-4 rounded-xl bg-amber-50/50 border border-amber-200/90 flex items-center justify-between gap-4">
+                <div className="p-4 rounded-xl bg-amber-50/50 border border-amber-200/90 flex flex-wrap items-center justify-between gap-4">
                   <div className="flex items-center gap-2.5">
                     <div className="w-9 h-9 rounded-lg bg-amber-500 text-slate-950 flex items-center justify-center shrink-0">
                       <Monitor className="w-5 h-5" />
                     </div>
                     <div>
-                      <div className="text-xs sm:text-sm font-bold text-slate-950 flex items-center gap-2">
+                      <div className="text-sm font-bold text-slate-950 flex items-center gap-2">
                         <span>تعداد کامپیوتر رومیزی و مانیتور</span>
-                        <span className="text-[11px] px-2 py-0.5 rounded-full bg-amber-200 text-amber-950 font-semibold">مهم</span>
+                        <span className="text-xs px-2 py-0.5 rounded-full bg-amber-200 text-amber-950 font-semibold">مهم</span>
                       </div>
-                      <div className="text-[11px] text-slate-600">کیس + مانیتور پرسنل (حدود ۲۲۰ وات هر ست اداری)</div>
+                      <div className="text-xs text-slate-600">کیس + مانیتور پرسنل (حدود ۲۲۰ وات هر ست اداری)</div>
                     </div>
                   </div>
                   
@@ -847,7 +847,7 @@ ${indHasCctv ? `- سیستم امنیتی و نظارت تصویری سوله: �
                     <button
                       type="button"
                       onClick={() => setOfficeComputers(Math.max(0, officeComputers - 1))}
-                      className="w-7 h-7 rounded-lg bg-slate-100 hover:bg-amber-100 hover:text-amber-900 text-slate-700 flex items-center justify-center transition-colors cursor-pointer"
+                      className="w-11 h-11 rounded-lg bg-slate-100 hover:bg-amber-100 hover:text-amber-900 text-slate-700 flex items-center justify-center transition-colors cursor-pointer"
                       title="کاهش تعداد کامپیوتر"
                     >
                       <Minus className="w-3.5 h-3.5" />
@@ -858,24 +858,24 @@ ${indHasCctv ? `- سیستم امنیتی و نظارت تصویری سوله: �
                     <button
                       type="button"
                       onClick={() => setOfficeComputers(Math.min(50, officeComputers + 1))}
-                      className="w-7 h-7 rounded-lg bg-slate-100 hover:bg-amber-100 hover:text-amber-900 text-slate-700 flex items-center justify-center transition-colors cursor-pointer"
+                      className="w-11 h-11 rounded-lg bg-slate-100 hover:bg-amber-100 hover:text-amber-900 text-slate-700 flex items-center justify-center transition-colors cursor-pointer"
                       title="افزایش تعداد کامپیوتر"
                     >
                       <Plus className="w-3.5 h-3.5" />
                     </button>
-                    <span className="text-[11px] text-slate-600 pr-1">دستگاه</span>
+                    <span className="text-xs text-slate-600 pr-1">دستگاه</span>
                   </div>
                 </div>
 
                 {/* 2. Laptops */}
-                <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/90 flex items-center justify-between gap-4">
+                <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/90 flex flex-wrap items-center justify-between gap-4">
                   <div className="flex items-center gap-2.5">
                     <div className="w-8 h-8 rounded-lg bg-amber-100 text-amber-800 flex items-center justify-center shrink-0">
-                      <Laptop className="w-4 h-4 text-amber-600" />
+                      <Laptop className="w-4 h-4 text-amber-700" />
                     </div>
                     <div>
-                      <div className="text-xs sm:text-sm font-bold text-slate-900">تعداد لپ‌تاپ‌های اداری</div>
-                      <div className="text-[11px] text-slate-500">میانگین ۶۵ وات شارژ مداوم روزانه</div>
+                      <div className="text-sm font-bold text-slate-900">تعداد لپ‌تاپ‌های اداری</div>
+                      <div className="text-xs text-slate-600">میانگین ۶۵ وات شارژ مداوم روزانه</div>
                     </div>
                   </div>
                   
@@ -883,7 +883,7 @@ ${indHasCctv ? `- سیستم امنیتی و نظارت تصویری سوله: �
                     <button
                       type="button"
                       onClick={() => setOfficeLaptops(Math.max(0, officeLaptops - 1))}
-                      className="w-7 h-7 rounded-lg bg-slate-100 hover:bg-amber-100 hover:text-amber-900 text-slate-700 flex items-center justify-center transition-colors cursor-pointer"
+                      className="w-11 h-11 rounded-lg bg-slate-100 hover:bg-amber-100 hover:text-amber-900 text-slate-700 flex items-center justify-center transition-colors cursor-pointer"
                     >
                       <Minus className="w-3.5 h-3.5" />
                     </button>
@@ -893,23 +893,23 @@ ${indHasCctv ? `- سیستم امنیتی و نظارت تصویری سوله: �
                     <button
                       type="button"
                       onClick={() => setOfficeLaptops(Math.min(30, officeLaptops + 1))}
-                      className="w-7 h-7 rounded-lg bg-slate-100 hover:bg-amber-100 hover:text-amber-900 text-slate-700 flex items-center justify-center transition-colors cursor-pointer"
+                      className="w-11 h-11 rounded-lg bg-slate-100 hover:bg-amber-100 hover:text-amber-900 text-slate-700 flex items-center justify-center transition-colors cursor-pointer"
                     >
                       <Plus className="w-3.5 h-3.5" />
                     </button>
-                    <span className="text-[11px] text-slate-500 pr-1">دستگاه</span>
+                    <span className="text-xs text-slate-600 pr-1">دستگاه</span>
                   </div>
                 </div>
 
                 {/* 3. Office Lighting */}
-                <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/90 flex items-center justify-between gap-4">
+                <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/90 flex flex-wrap items-center justify-between gap-4">
                   <div className="flex items-center gap-2.5">
                     <div className="w-8 h-8 rounded-lg bg-amber-100 text-amber-800 flex items-center justify-center shrink-0">
-                      <Lightbulb className="w-4 h-4 text-amber-600" />
+                      <Lightbulb className="w-4 h-4 text-amber-700" />
                     </div>
                     <div>
-                      <div className="text-xs sm:text-sm font-bold text-slate-900">روشنایی دفتر (پنل‌های سقفی LED)</div>
-                      <div className="text-[11px] text-slate-500">میانگین ۱۸ وات در طول ساعات کاری</div>
+                      <div className="text-sm font-bold text-slate-900">روشنایی دفتر (پنل‌های سقفی LED)</div>
+                      <div className="text-xs text-slate-600">میانگین ۱۸ وات در طول ساعات کاری</div>
                     </div>
                   </div>
                   
@@ -917,7 +917,7 @@ ${indHasCctv ? `- سیستم امنیتی و نظارت تصویری سوله: �
                     <button
                       type="button"
                       onClick={() => setOfficeLamps(Math.max(0, officeLamps - 2))}
-                      className="w-7 h-7 rounded-lg bg-slate-100 hover:bg-amber-100 hover:text-amber-900 text-slate-700 flex items-center justify-center transition-colors cursor-pointer"
+                      className="w-11 h-11 rounded-lg bg-slate-100 hover:bg-amber-100 hover:text-amber-900 text-slate-700 flex items-center justify-center transition-colors cursor-pointer"
                     >
                       <Minus className="w-3.5 h-3.5" />
                     </button>
@@ -927,11 +927,11 @@ ${indHasCctv ? `- سیستم امنیتی و نظارت تصویری سوله: �
                     <button
                       type="button"
                       onClick={() => setOfficeLamps(Math.min(80, officeLamps + 2))}
-                      className="w-7 h-7 rounded-lg bg-slate-100 hover:bg-amber-100 hover:text-amber-900 text-slate-700 flex items-center justify-center transition-colors cursor-pointer"
+                      className="w-11 h-11 rounded-lg bg-slate-100 hover:bg-amber-100 hover:text-amber-900 text-slate-700 flex items-center justify-center transition-colors cursor-pointer"
                     >
                       <Plus className="w-3.5 h-3.5" />
                     </button>
-                    <span className="text-[11px] text-slate-500 pr-1">عدد</span>
+                    <span className="text-xs text-slate-600 pr-1">عدد</span>
                   </div>
                 </div>
 
@@ -939,14 +939,14 @@ ${indHasCctv ? `- سیستم امنیتی و نظارت تصویری سوله: �
                 <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/90 flex items-center justify-between">
                   <div className="flex items-center gap-2.5">
                     <div className="w-8 h-8 rounded-lg bg-amber-100 text-amber-800 flex items-center justify-center shrink-0">
-                      <Server className="w-4 h-4 text-amber-600" />
+                      <Server className="w-4 h-4 text-amber-700" />
                     </div>
                     <div>
-                      <div className="text-xs sm:text-sm font-bold text-slate-900">رک شبکه، سرور محلی، سوییچ و مودم</div>
-                      <div className="text-[11px] text-slate-500">پایداری شبکه و برق بدون وقفه بدون خاموشی</div>
+                      <div className="text-sm font-bold text-slate-900">رک شبکه، سرور محلی، سوییچ و مودم</div>
+                      <div className="text-xs text-slate-600">پایداری شبکه و برق بدون وقفه بدون خاموشی</div>
                     </div>
                   </div>
-                  <label className="relative inline-flex items-center cursor-pointer">
+                  <label className="relative inline-flex items-center cursor-pointer before:absolute before:-inset-2.5">
                     <input
                       type="checkbox"
                       checked={officeServerRack}
@@ -962,14 +962,14 @@ ${indHasCctv ? `- سیستم امنیتی و نظارت تصویری سوله: �
                 <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/90 flex items-center justify-between">
                   <div className="flex items-center gap-2.5">
                     <div className="w-8 h-8 rounded-lg bg-amber-100 text-amber-800 flex items-center justify-center shrink-0">
-                      <Printer className="w-4 h-4 text-amber-600" />
+                      <Printer className="w-4 h-4 text-amber-700" />
                     </div>
                     <div>
-                      <div className="text-xs sm:text-sm font-bold text-slate-900">پرینتر و دستگاه کپی اداری چندکاره</div>
-                      <div className="text-[11px] text-slate-500">مصرف چرخشی و لحظه‌ای چاپ اسناد</div>
+                      <div className="text-sm font-bold text-slate-900">پرینتر و دستگاه کپی اداری چندکاره</div>
+                      <div className="text-xs text-slate-600">مصرف چرخشی و لحظه‌ای چاپ اسناد</div>
                     </div>
                   </div>
-                  <label className="relative inline-flex items-center cursor-pointer">
+                  <label className="relative inline-flex items-center cursor-pointer before:absolute before:-inset-2.5">
                     <input
                       type="checkbox"
                       checked={officePrinter}
@@ -986,14 +986,14 @@ ${indHasCctv ? `- سیستم امنیتی و نظارت تصویری سوله: �
                   <div className="flex items-center justify-between">
                     <div className="flex items-center gap-2.5">
                       <div className="w-8 h-8 rounded-lg bg-amber-100 text-amber-800 flex items-center justify-center shrink-0">
-                        <Wind className="w-4 h-4 text-amber-600" />
+                        <Wind className="w-4 h-4 text-amber-700" />
                       </div>
                       <div>
-                        <div className="text-xs sm:text-sm font-bold text-slate-900">کولر گازی / اسپلیت اداری</div>
-                        <div className="text-[11px] text-slate-500">تهویه و سرمایش فضای کاری</div>
+                        <div className="text-sm font-bold text-slate-900">کولر گازی / اسپلیت اداری</div>
+                        <div className="text-xs text-slate-600">تهویه و سرمایش فضای کاری</div>
                       </div>
                     </div>
-                    <label className="relative inline-flex items-center cursor-pointer">
+                    <label className="relative inline-flex items-center cursor-pointer before:absolute before:-inset-2.5">
                       <input
                         type="checkbox"
                         checked={officeCooler}
@@ -1007,7 +1007,7 @@ ${indHasCctv ? `- سیستم امنیتی و نظارت تصویری سوله: �
 
                   {officeCooler && (
                     <div className="pt-2 border-t border-slate-200/80">
-                      <span className="text-slate-600 block mb-1.5 font-medium text-[11px]">ظرفیت اسپلیت اداری (BTU):</span>
+                      <span className="text-slate-600 block mb-1.5 font-medium text-xs">ظرفیت اسپلیت اداری (BTU):</span>
                       <div className="grid grid-cols-3 gap-2 text-xs">
                         {[
                           { id: '18000', label: '۱۸۰۰۰ (فضای تا ۴۰ متر)' },
@@ -1045,19 +1045,19 @@ ${indHasCctv ? `- سیستم امنیتی و نظارت تصویری سوله: �
                     <span className="w-2 h-2 rounded-full bg-amber-500"></span>
                     ۲. تجهیزات سوله صنعتی، کارگاه و خط تولید:
                   </span>
-                  <span className="text-[11px] font-normal text-amber-700 font-semibold">پروژکتورها و توان دستگاه‌های صنعتی</span>
+                  <span className="text-xs font-normal text-amber-700 font-semibold">پروژکتورها و توان دستگاه‌های صنعتی</span>
                 </label>
 
                 {/* 1. Industrial Floodlights (پروژکتورهای سوله) */}
                 <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/90 space-y-3">
-                  <div className="flex items-center justify-between gap-4">
+                  <div className="flex flex-wrap items-center justify-between gap-4">
                     <div className="flex items-center gap-2.5">
                       <div className="w-9 h-9 rounded-lg bg-amber-500 text-slate-950 flex items-center justify-center shrink-0">
                         <Lightbulb className="w-5 h-5" />
                       </div>
                       <div>
-                        <div className="text-xs sm:text-sm font-bold text-slate-950">پروژکتورهای روشنایی سوله صنعتی</div>
-                        <div className="text-[11px] text-slate-600">تعداد پروژکتورهای SMD/LED و توان هرکدام</div>
+                        <div className="text-sm font-bold text-slate-950">پروژکتورهای روشنایی سوله صنعتی</div>
+                        <div className="text-xs text-slate-600">تعداد پروژکتورهای SMD/LED و توان هرکدام</div>
                       </div>
                     </div>
                     
@@ -1066,7 +1066,7 @@ ${indHasCctv ? `- سیستم امنیتی و نظارت تصویری سوله: �
                       <button
                         type="button"
                         onClick={() => setIndFloodlightsCount(Math.max(1, indFloodlightsCount - 1))}
-                        className="w-7 h-7 rounded-lg bg-slate-100 hover:bg-amber-100 hover:text-amber-900 text-slate-700 flex items-center justify-center transition-colors cursor-pointer"
+                        className="w-11 h-11 rounded-lg bg-slate-100 hover:bg-amber-100 hover:text-amber-900 text-slate-700 flex items-center justify-center transition-colors cursor-pointer"
                         title="کاهش پروژکتور"
                       >
                         <Minus className="w-3.5 h-3.5" />
@@ -1077,18 +1077,18 @@ ${indHasCctv ? `- سیستم امنیتی و نظارت تصویری سوله: �
                       <button
                         type="button"
                         onClick={() => setIndFloodlightsCount(Math.min(50, indFloodlightsCount + 1))}
-                        className="w-7 h-7 rounded-lg bg-slate-100 hover:bg-amber-100 hover:text-amber-900 text-slate-700 flex items-center justify-center transition-colors cursor-pointer"
+                        className="w-11 h-11 rounded-lg bg-slate-100 hover:bg-amber-100 hover:text-amber-900 text-slate-700 flex items-center justify-center transition-colors cursor-pointer"
                         title="افزایش پروژکتور"
                       >
                         <Plus className="w-3.5 h-3.5" />
                       </button>
-                      <span className="text-[11px] text-slate-600 pr-1">عدد</span>
+                      <span className="text-xs text-slate-600 pr-1">عدد</span>
                     </div>
                   </div>
 
                   <div className="pt-2 border-t border-slate-200/80 grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
                     <div>
-                      <span className="text-slate-600 block mb-1.5 font-medium text-[11px]">توان هر پروژکتور:</span>
+                      <span className="text-slate-600 block mb-1.5 font-medium text-xs">توان هر پروژکتور:</span>
                       <div className="grid grid-cols-4 gap-1.5">
                         {[
                           { id: '100', label: '۱۰۰W' },
@@ -1113,7 +1113,7 @@ ${indHasCctv ? `- سیستم امنیتی و نظارت تصویری سوله: �
                     </div>
 
                     <div>
-                      <span className="text-slate-600 block mb-1.5 font-medium text-[11px]">ساعت روشن ماندن در شبانه‌روز:</span>
+                      <span className="text-slate-600 block mb-1.5 font-medium text-xs">ساعت روشن ماندن در شبانه‌روز:</span>
                       <div className="flex items-center gap-2 bg-white px-3 py-1.5 rounded-lg border border-slate-200">
                         <input
                           type="range"
@@ -1140,11 +1140,11 @@ ${indHasCctv ? `- سیستم امنیتی و نظارت تصویری سوله: �
                         <Factory className="w-5 h-5" />
                       </div>
                       <div>
-                        <div className="text-xs sm:text-sm font-bold text-slate-950 flex items-center gap-2">
+                        <div className="text-sm font-bold text-slate-950 flex items-center gap-2">
                           <span>مجموع توان دستگاه‌های صنعتی و خط تولید</span>
-                          <span className="text-[11px] px-2 py-0.5 rounded-full bg-amber-200 text-amber-950 font-bold">ورود دستی کاربر</span>
+                          <span className="text-xs px-2 py-0.5 rounded-full bg-amber-200 text-amber-950 font-bold">ورود دستی کاربر</span>
                         </div>
-                        <div className="text-[11px] text-slate-600">میزان کیلووات دستگاه‌ها و ماشین‌آلاتی که همزمان کار می‌کنند</div>
+                        <div className="text-xs text-slate-600">میزان کیلووات دستگاه‌ها و ماشین‌آلاتی که همزمان کار می‌کنند</div>
                       </div>
                     </div>
                   </div>
@@ -1183,7 +1183,7 @@ ${indHasCctv ? `- سیستم امنیتی و نظارت تصویری سوله: �
                       className="w-full accent-amber-500 h-2 bg-slate-200 rounded-lg cursor-pointer"
                     />
                     
-                    <div className="flex justify-between text-[11px] text-slate-500 font-mono">
+                    <div className="flex justify-between text-xs text-slate-600 font-mono">
                       <span>۲ kW (کارگاه سبک)</span>
                       <span>۱۰۰ kW (کارگاه بزرگ)</span>
                       <span>۲۰۰ kW (کارخانه و خط تولید)</span>
@@ -1193,7 +1193,7 @@ ${indHasCctv ? `- سیستم امنیتی و نظارت تصویری سوله: �
                   {/* Machine runtime hours & Surge factor */}
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
                     <div>
-                      <span className="text-slate-700 block mb-1 font-medium text-[11px]">ساعت کارکرد روزانه دستگاه‌ها:</span>
+                      <span className="text-slate-700 block mb-1 font-medium text-xs">ساعت کارکرد روزانه دستگاه‌ها:</span>
                       <div className="flex items-center gap-2 bg-white px-3 py-1.5 rounded-lg border border-slate-200">
                         <input
                           type="range"
@@ -1211,7 +1211,7 @@ ${indHasCctv ? `- سیستم امنیتی و نظارت تصویری سوله: �
                     </div>
 
                     <div>
-                      <span className="text-slate-700 block mb-1 font-medium text-[11px]">نوع استارت الکتروموتورها:</span>
+                      <span className="text-slate-700 block mb-1 font-medium text-xs">نوع استارت الکتروموتورها:</span>
                       <div className="grid grid-cols-2 gap-2">
                         <button
                           type="button"
@@ -1245,14 +1245,14 @@ ${indHasCctv ? `- سیستم امنیتی و نظارت تصویری سوله: �
                   <div className="flex items-center justify-between">
                     <div className="flex items-center gap-2.5">
                       <div className="w-8 h-8 rounded-lg bg-amber-100 text-amber-800 flex items-center justify-center shrink-0">
-                        <Wrench className="w-4 h-4 text-amber-600" />
+                        <Wrench className="w-4 h-4 text-amber-700" />
                       </div>
                       <div>
-                        <div className="text-xs sm:text-sm font-bold text-slate-900">کمپرسور باد صنعتی / پمپ آب فشار قوی</div>
-                        <div className="text-[11px] text-slate-500">تجهیز هوای فشرده یا گردش سیالات صنعتی</div>
+                        <div className="text-sm font-bold text-slate-900">کمپرسور باد صنعتی / پمپ آب فشار قوی</div>
+                        <div className="text-xs text-slate-600">تجهیز هوای فشرده یا گردش سیالات صنعتی</div>
                       </div>
                     </div>
-                    <label className="relative inline-flex items-center cursor-pointer">
+                    <label className="relative inline-flex items-center cursor-pointer before:absolute before:-inset-2.5">
                       <input
                         type="checkbox"
                         checked={indHasCompressor}
@@ -1266,7 +1266,7 @@ ${indHasCctv ? `- سیستم امنیتی و نظارت تصویری سوله: �
 
                   {indHasCompressor && (
                     <div className="pt-2 border-t border-slate-200/80">
-                      <span className="text-slate-600 block mb-1.5 font-medium text-[11px]">قدرت موتور کمپرسور:</span>
+                      <span className="text-slate-600 block mb-1.5 font-medium text-xs">قدرت موتور کمپرسور:</span>
                       <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs">
                         {[
                           { id: '3', label: '۳ اسب (3 HP)' },
@@ -1296,14 +1296,14 @@ ${indHasCctv ? `- سیستم امنیتی و نظارت تصویری سوله: �
                 <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/90 flex items-center justify-between">
                   <div className="flex items-center gap-2.5">
                     <div className="w-8 h-8 rounded-lg bg-amber-100 text-amber-800 flex items-center justify-center shrink-0">
-                      <Shield className="w-4 h-4 text-amber-600" />
+                      <Shield className="w-4 h-4 text-amber-700" />
                     </div>
                     <div>
-                      <div className="text-xs sm:text-sm font-bold text-slate-900">سیستم نظارت تصویری و دزدگیر پیرامونی سوله</div>
-                      <div className="text-[11px] text-slate-500">دوربین‌های دید در شب، دستگاه NVR و رادیو وایرلس</div>
+                      <div className="text-sm font-bold text-slate-900">سیستم نظارت تصویری و دزدگیر پیرامونی سوله</div>
+                      <div className="text-xs text-slate-600">دوربین‌های دید در شب، دستگاه NVR و رادیو وایرلس</div>
                     </div>
                   </div>
-                  <label className="relative inline-flex items-center cursor-pointer">
+                  <label className="relative inline-flex items-center cursor-pointer before:absolute before:-inset-2.5">
                     <input
                       type="checkbox"
                       checked={indHasCctv}
@@ -1326,17 +1326,17 @@ ${indHasCctv ? `- سیستم امنیتی و نظارت تصویری سوله: �
             {/* Header */}
             <div className="flex items-center justify-between border-b border-slate-100 pb-4">
               <div className="flex items-center gap-2">
-                <Sparkles className="w-5 h-5 text-amber-600" />
+                <Sparkles className="w-5 h-5 text-amber-700" />
                 <h3 className="text-base font-bold text-slate-950">برآورد مهندسی تجهیزات خورشیدی</h3>
               </div>
-              <span className="text-[11px] px-2.5 py-0.5 rounded-full bg-amber-50 text-amber-900 border border-amber-200 font-medium">
+              <span className="text-xs px-2.5 py-0.5 rounded-full bg-amber-50 text-amber-900 border border-amber-200 font-medium">
                 برآورد اولیه
               </span>
             </div>
 
             {/* Design basis: annual average vs. short winter days */}
             <div className="space-y-1.5">
-              <span className="text-[11px] font-bold text-slate-700 block">مبنای طراحی سیستم:</span>
+              <span className="text-xs font-bold text-slate-700 block">مبنای طراحی سیستم:</span>
               <div className="grid grid-cols-2 gap-2 text-xs" role="group" aria-label="مبنای طراحی سیستم">
                 {[
                   { id: 'annual', label: 'میانگین سالانه', hint: '۵ ساعت آفتاب مؤثر' },
@@ -1354,7 +1354,7 @@ ${indHasCctv ? `- سیستم امنیتی و نظارت تصویری سوله: �
                     }`}
                   >
                     <span className="block">{item.label}</span>
-                    <span className="block text-[11px] font-normal opacity-80">{item.hint}</span>
+                    <span className="block text-xs font-normal opacity-80">{item.hint}</span>
                   </button>
                 ))}
               </div>
@@ -1365,50 +1365,50 @@ ${indHasCctv ? `- سیستم امنیتی و نظارت تصویری سوله: �
               
               {/* kW Capacity */}
               <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/80 text-center">
-                <div className="text-[11px] text-slate-500 flex items-center justify-center gap-1">
-                  <Zap className="w-3.5 h-3.5 text-amber-600" />
+                <div className="text-xs text-slate-600 flex items-center justify-center gap-1">
+                  <Zap className="w-3.5 h-3.5 text-amber-700" />
                   ظرفیت پیشنهادی
                 </div>
                 <div className="text-2xl sm:text-3xl font-black text-slate-950 mt-1 font-mono">
-                  {fa(calculatedKw)} <span className="text-xs font-sans text-slate-500">kW</span>
+                  {fa(calculatedKw)} <span className="text-xs font-sans text-slate-600">kW</span>
                 </div>
-                <div className="text-[11px] text-slate-500 mt-0.5">توان نیروگاه خورشیدی</div>
+                <div className="text-xs text-slate-600 mt-0.5">توان نیروگاه خورشیدی</div>
               </div>
 
               {/* Solar Panels Count */}
               <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/80 text-center">
-                <div className="text-[11px] text-slate-500 flex items-center justify-center gap-1">
-                  <Sun className="w-3.5 h-3.5 text-amber-600" />
+                <div className="text-xs text-slate-600 flex items-center justify-center gap-1">
+                  <Sun className="w-3.5 h-3.5 text-amber-700" />
                   تعداد پنل ۵۵۰ وات
                 </div>
                 <div className="text-2xl sm:text-3xl font-black text-slate-950 mt-1 font-mono">
-                  {fa(panelCount)} <span className="text-xs font-sans text-slate-500">عدد</span>
+                  {fa(panelCount)} <span className="text-xs font-sans text-slate-600">عدد</span>
                 </div>
-                <div className="text-[11px] text-slate-500 mt-0.5">مونوکریستال هاف‌سل</div>
+                <div className="text-xs text-slate-600 mt-0.5">مونوکریستال هاف‌سل</div>
               </div>
 
               {/* Inverter Capacity */}
               <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/80 text-center">
-                <div className="text-[11px] text-slate-500 flex items-center justify-center gap-1">
-                  <Zap className="w-3.5 h-3.5 text-amber-600" />
+                <div className="text-xs text-slate-600 flex items-center justify-center gap-1">
+                  <Zap className="w-3.5 h-3.5 text-amber-700" />
                   توان اینورتر
                 </div>
                 <div className="text-xl sm:text-2xl font-black text-slate-900 mt-1 font-mono">
-                  {fa(inverterKw)} <span className="text-xs font-sans text-slate-500">kW</span>
+                  {fa(inverterKw)} <span className="text-xs font-sans text-slate-600">kW</span>
                 </div>
-                <div className="text-[11px] text-slate-500 mt-0.5">تمام سینوسی Growatt</div>
+                <div className="text-xs text-slate-600 mt-0.5">تمام سینوسی Growatt</div>
               </div>
 
               {/* Battery (Lithium Only!) */}
               <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/80 text-center">
-                <div className="text-[11px] text-slate-500 flex items-center justify-center gap-1">
-                  <Battery className="w-3.5 h-3.5 text-amber-600" />
+                <div className="text-xs text-slate-600 flex items-center justify-center gap-1">
+                  <Battery className="w-3.5 h-3.5 text-amber-700" />
                   بانک باتری لیتیومی
                 </div>
                 <div className="text-xl sm:text-2xl font-black text-amber-700 mt-1 font-mono">
-                  {fa(batteryKwh)} <span className="text-xs font-sans text-slate-500">kWh</span>
+                  {fa(batteryKwh)} <span className="text-xs font-sans text-slate-600">kWh</span>
                 </div>
-                <div className="text-[11px] text-slate-500 mt-0.5">باتری هوشمند LiFePO4</div>
+                <div className="text-xs text-slate-600 mt-0.5">باتری هوشمند LiFePO4</div>
               </div>
 
             </div>
@@ -1416,17 +1416,17 @@ ${indHasCctv ? `- سیستم امنیتی و نظارت تصویری سوله: �
             {/* Technical Recommendation Note */}
             <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-200/80 text-xs text-slate-700 space-y-1">
               <div className="text-slate-900 font-semibold flex items-center gap-1">
-                <CheckCircle2 className="w-3.5 h-3.5 text-amber-600" />
+                <CheckCircle2 className="w-3.5 h-3.5 text-amber-700" />
                 توصیه مهندسی {COMPANY_INFO.name}:
               </div>
-              <p className="text-[11px] text-slate-600 leading-relaxed font-normal">
+              <p className="text-sm text-slate-600 leading-relaxed font-normal">
                 {propertyType === 'residential-villa' && `بر اساس مصرف روزانه حدود ${fa(Math.round(totalDailyWh / 100) / 10)} کیلووات‌ساعت، سیستم فوق با بانک باتری لیتیومی LiFePO4 با طول عمر بالای ۱۰ سال و راندمان ۹۵٪ پیشنهاد می‌شود.`}
                 {propertyType === 'office-commercial' && `برای ${fa(officeComputers)} کامپیوتر و سایر بارهای حساس اداری با مصرف روزانه حدود ${fa(Math.round(totalDailyWh / 100) / 10)} کیلووات‌ساعت، اینورتر تمام سینوسی با قابلیت Zero Transfer Time جهت جلوگیری از ری‌استارت سیستم‌ها پیشنهاد می‌گردد.`}
                 {propertyType === 'industrial-warehouse' && `برای بارهای صنعتی و روشنایی سوله با مصرف روزانه ${fa(Math.round(totalDailyWh / 100) / 10)} کیلووات‌ساعت، محاسبه بر اساس تحمل جریان استارت هجومی و پایداری در اوج بار خط تولید انجام شده است.`}
               </p>
             </div>
 
-            <p className="text-[11px] text-slate-500 leading-relaxed">
+            <p className="text-sm text-slate-600 leading-relaxed">
               این ابزار ظرفیت و تجهیزات را برآورد می‌کند؛ قیمت تجهیزات روزانه تغییر می‌کند و در پیش‌فاکتور رسمی پس از بررسی کارشناس اعلام می‌شود.
             </p>
 
@@ -1436,7 +1436,7 @@ ${indHasCctv ? `- سیستم امنیتی و نظارت تصویری سوله: �
                 href={`${COMPANY_INFO.whatsappUrl}?text=${getWhatsAppMessage()}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-full flex items-center justify-center gap-2.5 py-3.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs sm:text-sm shadow-xs hover:shadow transition-all active:scale-98 cursor-pointer"
+                className="w-full flex items-center justify-center gap-2.5 py-3.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-sm shadow-xs hover:shadow transition-all active:scale-98 cursor-pointer"
                 id="calculator-whatsapp-submit"
                 onClick={() => track('calc_submit', propertyType, undefined, calculatedKw)}
                 title="ارسال این برآورد به واتساپ مهندس نظام الشعرایی"

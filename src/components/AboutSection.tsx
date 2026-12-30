@@ -15,7 +15,7 @@ export const AboutSection: React.FC = () => {
         {/* Section Heading */}
         <div className="text-center max-w-3xl mx-auto mb-16 space-y-3">
           <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-50 text-amber-900 text-xs font-bold border border-amber-200 shadow-xs">
-            <Sparkles className="w-3.5 h-3.5 text-amber-600" />
+            <Sparkles className="w-3.5 h-3.5 text-amber-700" />
             <span>شناخت و فلسفه مهندسی {siteContent.company.nameFa}</span>
           </div>
           <h2 id="about-heading" className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-slate-950 tracking-tight">
@@ -38,20 +38,20 @@ export const AboutSection: React.FC = () => {
                 {/* Text & Icon badge instead of any photo/silhouette */}
                 <div className="border-b border-slate-100 pb-5">
                   <div className="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-amber-50 text-amber-800 text-xs font-bold border border-amber-200 mb-2">
-                    <Briefcase className="w-3.5 h-3.5 text-amber-600" />
+                    <Briefcase className="w-3.5 h-3.5 text-amber-700" />
                     <span>مدیریت ارشد</span>
                   </div>
                   <h3 className="text-xl font-black text-slate-950">{siteContent.about.ceoName}</h3>
-                  <p className="text-xs sm:text-sm text-slate-600 mt-2 leading-relaxed">
+                  <p className="text-sm text-slate-600 mt-2 leading-relaxed">
                     {siteContent.about.ceoBio}
                   </p>
                 </div>
 
-                <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/80 space-y-2 text-xs sm:text-sm text-slate-700 leading-relaxed text-right">
+                <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/80 space-y-2 text-sm text-slate-700 leading-relaxed text-right">
                   <p className="font-semibold text-slate-900">
                     «{siteContent.company.tagline}»
                   </p>
-                  <p className="text-xs text-slate-600">
+                  <p className="text-sm text-slate-600">
                     تعهد ما ارائه‌ی راهکارهای مهندسی دقیق با تجهیزات اورجینال و خدمات پشتیبانی مستمر جهت تضمین آرامش خاطر و استقلال کامل انرژی شماست.
                   </p>
                 </div>
@@ -62,7 +62,7 @@ export const AboutSection: React.FC = () => {
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
                     {CERTIFICATIONS.map((cert, idx) => (
                       <div key={idx} className="flex items-center gap-1.5 text-xs text-slate-700 bg-slate-50/80 px-2.5 py-1.5 rounded-lg border border-slate-200/60">
-                        <CheckCircle2 className="w-3.5 h-3.5 text-amber-600 shrink-0" />
+                        <CheckCircle2 className="w-3.5 h-3.5 text-amber-700 shrink-0" />
                         <span className="truncate">{cert}</span>
                       </div>
                     ))}
@@ -72,13 +72,13 @@ export const AboutSection: React.FC = () => {
               </div>
 
               <div className="mt-8 pt-5 border-t border-slate-100 flex items-center justify-between">
-                <div className="flex items-center gap-1.5 text-xs text-slate-500">
-                  <MapPin className="w-3.5 h-3.5 text-amber-600" />
+                <div className="flex items-center gap-1.5 text-xs text-slate-600">
+                  <MapPin className="w-3.5 h-3.5 text-amber-700" />
                   <span>{siteContent.company.city}، سه‌راه گیلاوند</span>
                 </div>
                 <a
                   href={`tel:${COMPANY_INFO.phone}`}
-                  className="text-xs font-bold text-amber-700 hover:text-amber-800 flex items-center gap-1.5"
+                  className="text-xs font-bold text-amber-700 hover:text-amber-800 flex min-h-11 items-center gap-1.5"
                   title={`تماس با ${siteContent.about.ceoName}`}
                 >
                   <PhoneCall className="w-3.5 h-3.5" />
@@ -100,7 +100,7 @@ export const AboutSection: React.FC = () => {
               <h3 className="text-base font-bold text-slate-950 mb-2">
                 تجهیزات معتبر بین‌المللی
               </h3>
-              <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal">
+              <p className="text-sm text-slate-600 leading-relaxed font-normal">
                 تامین مستقیم پنل‌های رده‌اول جهانی JA Solar، Jinko Solar، Trina، AE Solar و اینورترهای Growatt و Marsriva با تضمین کامل اصالت.
               </p>
             </article>
@@ -113,7 +113,7 @@ export const AboutSection: React.FC = () => {
               <h3 className="text-base font-bold text-slate-950 mb-2">
                 گارانتی و خدمات پشتیبانی
               </h3>
-              <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal">
+              <p className="text-sm text-slate-600 leading-relaxed font-normal">
                 {siteContent.warranty.installationWarranty ? `گارانتی نصب ${siteContent.warranty.installationWarranty} و ` : ''}
                 {siteContent.warranty.afterSalesService} به همراه پایش عملکرد و پشتیبانی فنی مداوم.
               </p>
@@ -127,7 +127,7 @@ export const AboutSection: React.FC = () => {
               <h3 className="text-base font-bold text-slate-950 mb-2">
                 پوشش سراسری مناطق هدف
               </h3>
-              <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal">
+              <p className="text-sm text-slate-600 leading-relaxed font-normal">
                 ارائه خدمات بازدید، طراحی و نصب مهندسی در مناطق اصلی شامل {siteContent.serviceAreas.join('، ')}.
               </p>
             </article>
@@ -140,7 +140,7 @@ export const AboutSection: React.FC = () => {
               <h3 className="text-base font-bold text-slate-950 mb-2">
                 مشاوره و ارزیابی فنی رایگان
               </h3>
-              <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal">
+              <p className="text-sm text-slate-600 leading-relaxed font-normal">
                 برآورد اولیه نیاز برقی و امکان‌سنجی تخصصی از ملک شما بدون دریافت هزینه، همراه با ارائه پیش‌فاکتور شفاف و شبیه‌سازی مالی.
               </p>
             </article>

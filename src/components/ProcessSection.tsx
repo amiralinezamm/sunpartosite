@@ -32,7 +32,7 @@ export const ProcessSection: React.FC = () => {
         {/* Section Heading */}
         <div className="text-center max-w-3xl mx-auto mb-16 space-y-3">
           <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-50 text-amber-900 text-xs font-bold border border-amber-200 shadow-xs">
-            <Shield className="w-3.5 h-3.5 text-amber-600" />
+            <Shield className="w-3.5 h-3.5 text-amber-700" />
             <span>فرآیند مهندسی و منظم</span>
           </div>
           <h2 id="process-heading" className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-slate-950 tracking-tight">
@@ -52,7 +52,7 @@ export const ProcessSection: React.FC = () => {
             >
               {/* Step number on top */}
               <div className="flex items-center justify-between mb-4">
-                <span className="text-2xl font-black text-amber-600 font-mono">
+                <span className="text-2xl font-black text-amber-700 font-mono">
                   {step.step}
                 </span>
                 <div className="w-10 h-10 rounded-xl bg-white border border-slate-200 text-amber-700 flex items-center justify-center group-hover:bg-amber-500 group-hover:text-slate-950 transition-colors shadow-xs">
@@ -64,12 +64,12 @@ export const ProcessSection: React.FC = () => {
                 <h3 className="text-sm font-bold text-slate-950 group-hover:text-amber-700 transition-colors">
                   {step.title}
                 </h3>
-                <p className="text-xs text-slate-600 leading-relaxed font-normal">
+                <p className="text-sm text-slate-600 leading-relaxed font-normal">
                   {step.desc}
                 </p>
               </div>
 
-              <div className="mt-4 pt-3 border-t border-slate-200/60 flex items-center justify-between text-[11px] text-slate-400">
+              <div className="mt-4 pt-3 border-t border-slate-200/60 flex items-center justify-between text-xs text-slate-600">
                 <span>مرحله {idx + 1} از ۵</span>
                 <span className="w-1.5 h-1.5 rounded-full bg-amber-500"></span>
               </div>

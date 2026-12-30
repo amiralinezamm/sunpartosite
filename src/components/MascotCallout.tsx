@@ -57,7 +57,7 @@ export const MascotCallout: React.FC<MascotCalloutProps> = ({ pose, title, text,
         />
         <div className="flex-1 self-center py-5 sm:py-7 space-y-3">
           <h3 className="text-sm sm:text-lg font-bold text-white">{title}</h3>
-          {text && <p className="text-xs sm:text-sm text-slate-300 leading-relaxed max-w-xl">{text}</p>}
+          {text && <p className="text-sm text-slate-300 leading-relaxed max-w-xl">{text}</p>}
           {children && <div className="flex flex-wrap items-center gap-3 pt-1">{children}</div>}
         </div>
       </div>

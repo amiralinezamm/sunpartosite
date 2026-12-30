@@ -33,7 +33,7 @@ export const BenefitsSection: React.FC = () => {
         {/* Section Heading */}
         <div className="text-center max-w-3xl mx-auto mb-16 space-y-3">
           <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-50 text-amber-900 text-xs font-bold border border-amber-200 shadow-xs">
-            <Sparkles className="w-3.5 h-3.5 text-amber-600" />
+            <Sparkles className="w-3.5 h-3.5 text-amber-700" />
             <span>مزایای قطعی و پایدار</span>
           </div>
           <h2 id="benefits-heading" className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-slate-950 tracking-tight">
@@ -57,7 +57,7 @@ export const BenefitsSection: React.FC = () => {
               <h3 className="text-base font-bold text-slate-950 group-hover:text-amber-700 transition-colors">
                 {benefit.title}
               </h3>
-              <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal">
+              <p className="text-sm text-slate-600 leading-relaxed font-normal">
                 {benefit.desc}
               </p>
             </div>
@@ -72,7 +72,7 @@ export const BenefitsSection: React.FC = () => {
             </div>
             <div>
               <h3 className="text-sm font-bold text-slate-950">هر ۱ کیلووات پنل خورشیدی، سالانه حدود ۱ تن انتشار دی‌اکسید کربن را کاهش می‌دهد</h3>
-              <p className="text-xs text-slate-600">کمک به حفظ باغات، هوای پاک و محیط زیست کم‌نظیر دماوند و فیروزکوه</p>
+              <p className="text-sm text-slate-600">کمک به حفظ باغات، هوای پاک و محیط زیست کم‌نظیر دماوند و فیروزکوه</p>
             </div>
           </div>
           <span className="text-xs font-bold px-3 py-1.5 rounded-lg bg-emerald-100 text-emerald-800 border border-emerald-300 shrink-0">

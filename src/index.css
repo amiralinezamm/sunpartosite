@@ -4,6 +4,12 @@
 @theme {
   --font-sans: 'Diodrum Arabic', Tahoma, ui-sans-serif, system-ui, sans-serif;
   --font-mono: 'Diodrum Arabic', Tahoma, ui-monospace, monospace;
+  /* Readability floor for the whole site: secondary text 14px, body text 16px.
+     Nothing smaller exists, so do not add arbitrary sizes such as text-[11px]. */
+  --text-xs: 0.875rem;
+  --text-xs--line-height: 1.6;
+  --text-sm: 1rem;
+  --text-sm--line-height: 1.75;
 }
 
 /* Two weights only, subset to Persian + Latin (about 19 KB each), preloaded and activated early in
@@ -40,6 +46,13 @@
     color: #0f172a;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
+  }
+  /* Comfortable touch size for every control and button-like link */
+  button,
+  select,
+  a[class*='rounded'],
+  input:not([type='checkbox']) {
+    min-height: 44px;
   }
 }
 
