@@ -43,7 +43,7 @@ const HeroMedia: React.FC = () => {
     <div className="absolute inset-0 overflow-hidden" aria-hidden="true">
       <picture>
         <source media={MOBILE_QUERY} srcSet={heroPosterMobile} width={480} height={720} />
-        <img src={heroPoster} alt="" width={1280} height={720} fetchPriority="high" className={frame} />
+        <img src={heroPoster} alt="" width={1600} height={900} fetchPriority="high" className={frame} />
       </picture>
       {videoSrc && (
         <video
@@ -80,7 +80,7 @@ const TrustStrip: React.FC = () => (
 
 export const Hero: React.FC = () => (
   <section id="hero" aria-label={`معرفی ${siteContent.company.nameFa}`} className="relative bg-[#0C1730] text-white">
-    <div className="relative flex flex-col justify-end md:justify-center min-h-[calc(100svh-4rem)] lg:min-h-svh max-h-[60rem] md:pb-28">
+    <div className="relative flex flex-col justify-end md:justify-center min-h-[calc(100svh-4rem)] lg:min-h-[92svh] max-h-[60rem] md:pb-28">
       <HeroMedia />
 
       <div className="relative w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-8 md:pb-0">
