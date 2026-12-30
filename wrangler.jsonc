@@ -27,6 +27,10 @@
       "database_id": "5a0088db-0536-4dbf-9eeb-a185b493285e"
     }
   ],
+  // Branch previews run without the analytics database, so test visits never reach the real statistics
+  "previews": {
+    "d1_databases": []
+  },
   "triggers": {
     "crons": ["30 21 * * *"]
   }
